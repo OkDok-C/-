@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAROWHY｜星象塔羅指引</title>
+
+  <!-- Google Fonts：古典神秘襯線體 + 易讀無襯線體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- 成員 A 負責的樣式表 -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 背景星空與光暈裝飾層（純視覺，不影響點擊） -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- 頂部導覽列 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand-logo" id="btn-home">
+        <span class="logo-symbol">✦</span>
+        <span class="logo-text">TAROWHY</span>
+      </a>
+      <button type="button" class="btn-ghost" id="btn-toggle-history">
+        占卜紀錄
+      </button>
+    </div>
+  </header>
+
+  <!-- 主要內容容器 -->
+  <main class="container">
+    <!-- =========================================================
+         畫面一：情境引導與問題輸入區（預設顯示）
+         ========================================================= -->
+    <section id="section-input" class="stage-section active">
+      <div class="hero-header">
+        <p class="eyebrow">MYSTIC GUIDANCE &amp; INSIGHT</p>
+        <h1 class="main-title">靜下心，向宇宙提出你的困惑</h1>
+        <p class="subtitle">
+          選擇你想探索的主題並輸入問題，透過三張牌陣（過去・現在・未來）獲得專屬指引。
+        </p>
+      </div>
+
+      <div class="glass-panel input-card">
+        <!-- 1. 問題分類選擇 -->
+        <div class="form-group">
+          <label class="form-label">1. 選擇占卜主題</label>
+          <div class="category-group" id="category-group">
+            <button type="button" class="category-btn is-active" data-category="general">
+              ✦ 綜合運勢
+            </button>
+            <button type="button" class="category-btn" data-category="love">
+              ♡ 感情關係
+            </button>
+            <button type="button" class="category-btn" data-category="career">
+              ❖ 事業發展
+            </button>
+            <button type="button" class="category-btn" data-category="study">
+              ✎ 學業考試
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. 問題輸入框 -->
+        <div class="form-group">
+          <label for="question-input" class="form-label">2. 寫下你心中的問題</label>
+          <textarea
+            id="question-input"
+            class="question-textarea"
+            rows="3"
+            maxlength="150"
+            placeholder="例如：我最近在考慮要不要轉換跑道，接下來的發展方向如何？"
+          ></textarea>
+          <div class="input-meta">
+            <span class="hint-text">問題越具體，牌面給出的建議會越清晰</span>
+            <span class="char-count"><span id="char-current">0</span> / 150</span>
+          </div>
+        </div>
+
+        <!-- 3. 預設牌陣說明 -->
+        <div class="spread-preview">
+          <span class="spread-badge">牌陣模式：聖三角時間流（3 張牌）</span>
+          <span class="spread-desc">過去根源 → 現在狀態 → 未來趨勢</span>
+        </div>
+
+        <!-- 開始抽牌按鈕 -->
+        <button type="button" id="btn-start" class="btn-primary btn-full">
+          開始洗牌與抽牌
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         畫面二：儀式感抽牌牌桌區（預設隱藏，加 .hidden）
+         ========================================================= -->
+    <!-- =========================================================
+         畫面二：儀式感牌桌（疊牌 → 洗牌 → 切牌 → 78 張攤開選牌）
+         ========================================================= -->
+         <section id="section-draw" class="stage-section hidden">
+            <div class="stage-header">
+              <p class="question-banner">
+                你的問題：<span id="display-question">尚未輸入問題</span>
+              </p>
+              <h2 class="stage-title" id="ritual-title">靜心默念問題，點擊開始洗牌</h2>
+              <p class="progress-indicator" id="ritual-subtitle">
+                步驟 1 / 3：洗牌與切牌（共 78 張完整塔羅牌）
+              </p>
+            </div>
+      
+            <!-- 階段 A & B：一疊牌（洗牌用）與三疊牌（切牌用） -->
+            <div id="ritual-table" class="ritual-table">
+              <!-- 視覺厚度牌疊（由 JS 放入層疊牌背） -->
+              <div id="deck-stack" class="deck-stack" title="點擊洗牌"></div>
+      
+              <!-- 切牌用的三疊牌（預設隱藏，按「切牌」時出現） -->
+              <div id="cut-piles" class="cut-piles hidden">
+                <div class="cut-pile" data-pile="0">
+                  <div class="tarot-back-design"></div>
+                  <span class="pile-label">左疊</span>
+                </div>
+                <div class="cut-pile" data-pile="1">
+                  <div class="tarot-back-design"></div>
+                  <span class="pile-label">中疊</span>
+                </div>
+                <div class="cut-pile" data-pile="2">
+                  <div class="tarot-back-design"></div>
+                  <span class="pile-label">右疊</span>
+                </div>
+              </div>
+            </div>
+      
+            <!-- 階段 C：78 張牌弧形攤開區（切牌完成後自動展開） -->
+            <div id="spread-viewport" class="spread-viewport hidden">
+              <p class="drag-hint">← 可左右拖曳或滑動瀏覽全部 78 張牌 →</p>
+              <div id="spread-track" class="spread-track"></div>
+            </div>
+      
+            <!-- 已選 3 張牌的進度槽位（攤牌後顯示） -->
+            <div id="picked-slots" class="picked-slots hidden">
+              <div class="picked-slot" data-slot-preview="0">1. 過去</div>
+              <div class="picked-slot" data-slot-preview="1">2. 現在</div>
+              <div class="picked-slot" data-slot-preview="2">3. 未來</div>
+            </div>
+      
+            <!-- 牌桌操作按鈕列 -->
+            <div class="action-bar">
+              <button type="button" id="btn-shuffle" class="btn-primary">
+                ✦ 開始洗牌
+              </button>
+              <button type="button" id="btn-cut" class="btn-secondary" disabled>
+                ✂ 進行切牌
+              </button>
+              <button type="button" id="btn-reset-deck" class="btn-secondary hidden">
+                重新洗牌
+              </button>
+              <button type="button" id="btn-reveal" class="btn-primary hidden" disabled>
+                查看牌面與解析 (<span id="selected-count">0</span>/3)
+              </button>
+            </div>
+          </section>
+
+    <!-- =========================================================
+         畫面三：3D 翻牌與深度解牌結果區（預設隱藏，加 .hidden）
+         ========================================================= -->
+    <section id="section-result" class="stage-section hidden">
+      <div class="stage-header">
+        <p class="question-banner">
+          占卜主題：<span id="result-category">綜合運勢</span> ｜ 問題：<span id="result-question">你的問題內容</span>
+        </p>
+        <h2 class="stage-title">點擊牌卡揭曉指引</h2>
+        <button type="button" id="btn-flip-all" class="btn-ghost btn-sm">
+          一鍵翻開全部牌面
+        </button>
+      </div>
+
+      <!-- 三張牌展示區（過去 / 現在 / 未來） -->
+      <div id="result-cards" class="result-grid">
+        <!-- 牌位 1：過去 -->
+        <article class="result-slot" data-slot="0">
+          <span class="position-label">過去・PAST</span>
+          <!-- 3D 翻牌三層核心結構（加上 .is-flipped 翻牌；加上 .is-reversed 逆位） -->
+          <div class="card" id="result-card-0">
+            <div class="card-inner">
+              <div class="card-back">
+                <img src="images/card-back.png" alt="塔羅牌背" />
+              </div>
+              <div class="card-front">
+                <img src="images/00-fool.png" alt="愚者" id="card-img-0" />
+              </div>
+            </div>
+          </div>
+          <div class="card-meta">
+            <h3 class="card-name" id="card-name-0">0. 愚者 The Fool</h3>
+            <span class="orientation-badge upright" id="card-orientation-0">正位</span>
+            <p class="card-keywords" id="card-keywords-0">新開始・冒險・純真・無畏</p>
+          </div>
+        </article>
+
+        <!-- 牌位 2：現在 -->
+        <article class="result-slot" data-slot="1">
+          <span class="position-label">現在・PRESENT</span>
+          <div class="card" id="result-card-1">
+            <div class="card-inner">
+              <div class="card-back">
+                <img src="images/card-back.png" alt="塔羅牌背" />
+              </div>
+              <div class="card-front">
+                <img src="images/01-magician.png" alt="魔術師" id="card-img-1" />
+              </div>
+            </div>
+          </div>
+          <div class="card-meta">
+            <h3 class="card-name" id="card-name-1">I. 魔術師 The Magician</h3>
+            <span class="orientation-badge reversed" id="card-orientation-1">逆位</span>
+            <p class="card-keywords" id="card-keywords-1">溝通受阻・猶豫・資源分散</p>
+          </div>
+        </article>
+
+        <!-- 牌位 3：未來 -->
+        <article class="result-slot" data-slot="2">
+          <span class="position-label">未來・FUTURE</span>
+          <div class="card" id="result-card-2">
+            <div class="card-inner">
+              <div class="card-back">
+                <img src="images/card-back.png" alt="塔羅牌背" />
+              </div>
+              <div class="card-front">
+                <img src="images/19-sun.png" alt="太陽" id="card-img-2" />
+              </div>
+            </div>
+          </div>
+          <div class="card-meta">
+            <h3 class="card-name" id="card-name-2">XIX. 太陽 The Sun</h3>
+            <span class="orientation-badge upright" id="card-orientation-2">正位</span>
+            <p class="card-keywords" id="card-keywords-2">成功・明朗・活力・喜悅</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 深度解牌報告區塊（成員 C 的解牌內容會渲染在此） -->
+      <div id="interpretation-box" class="glass-panel interpretation-panel">
+        <div class="panel-header">
+          <span class="panel-icon">✦</span>
+          <h3>星象牌義深度解析</h3>
+        </div>
+
+        <!-- 若串接 AI API 時可顯示的載入動畫 -->
+        <div id="ai-loading" class="loading-state hidden">
+          <div class="spinner"></div>
+          <p>正在連結牌面能量，為你撰寫專屬解析...</p>
+        </div>
+
+        <!-- 實際解析文字輸出區 -->
+        <div id="interpretation-content" class="interpretation-body">
+          <div class="reading-block">
+            <h4>【整體能量總覽】</h4>
+            <p id="reading-summary">
+              翻開上方牌卡後，系統將根據你的問題與三張牌的正逆位組合，為你呈現完整指引。
+            </p>
+          </div>
+          <div class="reading-block">
+            <h4>【牌陣細節與行動建議】</h4>
+            <p id="reading-advice">
+              請先點擊牌面檢視每一張牌的象徵訊息。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 底部操作按鈕 -->
+      <div class="action-bar">
+        <button type="button" id="btn-restart" class="btn-secondary">
+          再占卜一次
+        </button>
+        <button type="button" id="btn-copy-result" class="btn-primary">
+          複製占卜結果
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         歷史紀錄側邊欄 / 彈窗（預設隱藏，加 .hidden）
+         ========================================================= -->
+    <aside id="history-panel" class="history-drawer hidden" aria-label="歷史占卜紀錄">
+      <div class="drawer-header">
+        <h3>近期占卜紀錄</h3>
+        <button type="button" id="btn-close-history" class="btn-icon" aria-label="關閉紀錄">
+          ✕
+        </button>
+      </div>
+      <div id="history-list" class="history-list">
+        <!-- 成員 B 會將 localStorage 紀錄渲染在這裡 -->
+        <p class="empty-history">目前還沒有占卜紀錄喔！</p>
+      </div>
+      <div class="drawer-footer">
+        <button type="button" id="btn-clear-history" class="btn-ghost btn-sm">
+          清空所有紀錄
+        </button>
+      </div>
+    </aside>
+    <!-- 靜心三秒儀式過場層（預設隱藏） -->
+    <div id="meditation-overlay" class="meditation-overlay hidden" role="dialog" aria-modal="true">
+        <div class="meditation-content">
+          <div class="breathing-orb">
+            <span id="meditation-countdown" class="countdown-num">3</span>
+          </div>
+          <p class="meditation-eyebrow">CONNECTING WITH THE DECK</p>
+          <h2 class="meditation-title">靜下心來，閉眼三秒默念問題</h2>
+          <p class="meditation-desc">放慢呼吸，感受你與塔羅牌之間的能量連結…</p>
+          <p class="meditation-question">「<span id="meditation-question-text"></span>」</p>
+          <button type="button" id="btn-skip-meditation" class="btn-ghost btn-sm skip-btn">
+            略過儀式
+          </button>
+        </div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>TAROWHY Web Project ・ 僅供心靈探索與自我對話參考</p>
+  </footer>
+
+  <!-- JavaScript 載入順序：動畫 → 資料與解牌 → 歷史紀錄 → 主流程控制 -->
+  <script src="animation.js"></script>
+  <script src="interpreter.js"></script>
+  <script src="history.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
