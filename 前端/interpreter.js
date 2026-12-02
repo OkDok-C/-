@@ -31,11 +31,8 @@
   };
   const positions = ["過去根源", "現在狀態", "未來方向"];
 
-  async function getReading({ question, category, cards }) {
-    if (!Array.isArray(cards) || cards.length !== positions.length) {
-      throw new Error("時間流牌陣需要三張牌。");
-    }
-
+  // 原本寫好的本地深度規則解牌，保留作為斷線/無後端時的備援機制 (Fallback)
+  function getFallbackReading({ question, category, cards }) {
     const topic = Object.hasOwn(topics, category) ? topics[category] : topics.general;
     const [past, present, future] = cards.map((card) => {
       const info = card.isReversed ? card.reversed : card.upright;
@@ -83,6 +80,37 @@
     advice.push(`【回頭檢視】\n${topic.check}`);
 
     return { summary, advice: advice.join("\n\n") };
+  }
+
+  // 主函式：優先透過 HTTP POST 連線後端 AI 伺服器，失敗時無縫切換備援解牌
+  async function getReading({ question, category, cards }) {
+    if (!Array.isArray(cards) || cards.length !== positions.length) {
+      throw new Error("時間流牌陣需要三張牌。");
+    }
+
+    const API_URL = "http://127.0.0.1:5000/api/tarot-reading";
+
+    try {
+      const response = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question, category, cards }),
+      });
+
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+
+      const data = await response.json();
+      if (!data.summary || !data.advice) {
+        throw new Error("API 回傳格式不完整");
+      }
+
+      return { summary: data.summary, advice: data.advice };
+    } catch (error) {
+      console.warn("後端 AI 未連線，切換為本地備援解牌：", error);
+      return getFallbackReading({ question, category, cards });
+    }
   }
 
   window.TarotInterpreter = { getReading };
