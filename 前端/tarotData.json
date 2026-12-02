@@ -1,80 +1,1762 @@
 [
-    {"id": 0, "arcana": "major", "nameZh": "0. 愚者", "nameEn": "The Fool", "image": "images/the-fool/card.png", "upright": {"keywords": ["新開始", "冒險", "純真", "無畏"], "meaning": "踏上未知旅程的勇氣，保持開放心態迎接新機會。"}, "reversed": {"keywords": ["魯莽", "猶豫不前", "逃避現實"], "meaning": "可能因缺乏規劃而衝動行事，或過度擔憂而遲遲不敢出發。"}},
-    {"id": 1, "arcana": "major", "nameZh": "I. 魔術師", "nameEn": "The Magician", "image": "images/the-magician/card.png", "upright": {"keywords": ["創造力", "行動力", "資源齊備", "自信"], "meaning": "你已具備完成目標所需的工具與能力，現在正是主動實踐的好時機。"}, "reversed": {"keywords": ["溝通受阻", "猶豫", "資源分散"], "meaning": "想法未能有效落地，需檢視是否缺乏專注或過度自我懷疑。"}},
-    {"id": 2, "arcana": "major", "nameZh": "II. 女祭司", "nameEn": "The High Priestess", "image": "images/the-high-priestess/card.png", "upright": {"keywords": ["直覺", "內在智慧", "靜觀其變", "神秘"], "meaning": "答案藏在內心深處，先放慢腳步傾聽直覺與潛意識的訊號。"}, "reversed": {"keywords": ["忽略直覺", "表面化", "秘密曝光"], "meaning": "過度依賴外界意見而壓抑內心感受，或有隱藏資訊浮出水面。"}},
-    {"id": 3, "arcana": "major", "nameZh": "III. 皇后", "nameEn": "The Empress", "image": "images/the-empress/card.png", "upright": {"keywords": ["豐盛", "滋養", "美感", "溫柔創造"], "meaning": "能量飽滿且富有創造力，適合照顧自己並耐心培育計畫開花結果。"}, "reversed": {"keywords": ["過度付出", "創意停滯", "依賴"], "meaning": "可能把心力過度放在他人身上而忽略自身需求，需要重新找回平衡。"}},
-    {"id": 4, "arcana": "major", "nameZh": "IV. 皇帝", "nameEn": "The Emperor", "image": "images/the-emperor/card.png", "upright": {"keywords": ["秩序", "領導力", "穩定", "界線"], "meaning": "透過清晰的規則、自律與理性規劃，你能穩固現況並掌握主導權。"}, "reversed": {"keywords": ["固執", "控制欲", "缺乏紀律"], "meaning": "過度僵化或失去原則都容易引發衝突，需要調整彈性與執行力。"}},
-    {"id": 5, "arcana": "major", "nameZh": "V. 教皇", "nameEn": "The Hierophant", "image": "images/the-hierophant/card.png", "upright": {"keywords": ["傳統", "學習", "指引", "承諾"], "meaning": "遵循成熟方法或向有經驗的導師請益，能帶來穩健且值得信賴的進展。"}, "reversed": {"keywords": ["打破框架", "獨立思考", "墨守成規"], "meaning": "舊有規則已不完全適用，鼓勵你跳脫框架尋找屬於自己的價值觀。"}},
-    {"id": 6, "arcana": "major", "nameZh": "VI. 戀人", "nameEn": "The Lovers", "image": "images/the-lovers/card.png", "upright": {"keywords": ["和諧", "契合", "真誠選擇", "連結"], "meaning": "面臨與內心價值觀相關的重要選擇，真誠面對渴望將帶來良好連結。"}, "reversed": {"keywords": ["失衡", "猶豫不決", "價值衝突"], "meaning": "內心想法與行動尚未一致，在關係或決定上需要重新釐清底線。"}},
-    {"id": 7, "arcana": "major", "nameZh": "VII. 戰車", "nameEn": "The Chariot", "image": "images/the-chariot/card.png", "upright": {"keywords": ["突破", "意志力", "勝利", "前進"], "meaning": "憑藉堅定目標與專注力克服阻力，主動出擊就能推進局勢。"}, "reversed": {"keywords": ["失控", "方向迷惘", "急躁"], "meaning": "衝勁過頭或內在拉扯導致進度受阻，先穩住方向再加速。"}},
-    {"id": 8, "arcana": "major", "nameZh": "VIII. 力量", "nameEn": "Strength", "image": "images/strength/card.png", "upright": {"keywords": ["內在勇氣", "溫柔堅定", "耐心", "包容"], "meaning": "真正的力量來自冷靜與同理，以柔克剛比硬碰硬更能化解難關。"}, "reversed": {"keywords": ["自我懷疑", "情緒耗竭", "缺乏信心"], "meaning": "近期容易被壓力動搖自信，先允許自己休息並重新累積底氣。"}},
-    {"id": 9, "arcana": "major", "nameZh": "IX. 隱者", "nameEn": "The Hermit", "image": "images/the-hermit/card.png", "upright": {"keywords": ["獨處", "內省", "尋求真理", "沉澱"], "meaning": "暫時抽離外界喧囂，給自己一段安靜思考的時間，看清真正想要的方向。"}, "reversed": {"keywords": ["孤立", "逃避社交", "過度封閉"], "meaning": "過度退縮可能讓你錯失外界幫助，適時與信任的人交流會更清晰。"}},
-    {"id": 10, "arcana": "major", "nameZh": "X. 命運之輪", "nameEn": "Wheel of Fortune", "image": "images/wheel-of-fortune/card.png", "upright": {"keywords": ["轉折點", "契機", "順流", "週期變化"], "meaning": "局勢正迎來關鍵轉機，順應變化並敏捷抓住機會將開啟新階段。"}, "reversed": {"keywords": ["抗拒改變", "延遲", "反覆卡關"], "meaning": "外在進度暫時不如預期，檢視是否重複了舊模式，靜待時機成熟。"}},
-    {"id": 11, "arcana": "major", "nameZh": "XI. 正義", "nameEn": "Justice", "image": "images/justice/card.png", "upright": {"keywords": ["公平", "客觀", "因果", "理性決策"], "meaning": "以誠實與客觀角度衡量利弊，過去的努力將獲得相稱的回饋。"}, "reversed": {"keywords": ["失衡", "逃避責任", "偏見"], "meaning": "判斷容易受到情緒干擾，需要直面事實並調整不對等的狀態。"}},
-    {"id": 12, "arcana": "major", "nameZh": "XII. 倒吊人", "nameEn": "The Hanged Man", "image": "images/the-hanged-man/card.png", "upright": {"keywords": ["換位思考", "暫停", "沉澱", "新視角"], "meaning": "暫時的停滯並非壞事，試著放下執著、換個角度看問題會發現新解方。"}, "reversed": {"keywords": ["白費力氣", "抗拒停頓", "拖延"], "meaning": "明知方向不對卻仍在原地打轉，該果斷做出調整而不是繼續空等。"}},
-    {"id": 13, "arcana": "major", "nameZh": "XIII. 死神", "nameEn": "Death", "image": "images/death/card.png", "upright": {"keywords": ["結束與重生", "蛻變", "斷捨離", "新篇章"], "meaning": "一個舊階段自然告一段落，坦然告別不適合的事物才能迎來新生。"}, "reversed": {"keywords": ["執著過去", "害怕改變", "緩慢轉型"], "meaning": "因為捨不得放手而拉長了過渡期，接受改變會讓內心輕鬆許多。"}},
-    {"id": 14, "arcana": "major", "nameZh": "XIV. 節制", "nameEn": "Temperance", "image": "images/temperance/card.png", "upright": {"keywords": ["平衡", "調和", "療癒", "循序漸進"], "meaning": "保持從容節奏與中庸之道，不同元素正在溫和融合並朝正向發展。"}, "reversed": {"keywords": ["失衡", "過度極端", "缺乏耐心"], "meaning": "生活節奏或情緒容易走向極端，需要重新校準作息與內在步調。"}},
-    {"id": 15, "arcana": "major", "nameZh": "XV. 惡魔", "nameEn": "The Devil", "image": "images/the-devil/card.png", "upright": {"keywords": ["執念", "誘惑", "束縛", "慾望"], "meaning": "留意是否被某種習慣、關係或焦慮困住，其實解開鎖鏈的鑰匙在你手中。"}, "reversed": {"keywords": ["覺醒", "掙脫束縛", "重獲自由"], "meaning": "開始看清不健康的模式並準備抽身，正逐步找回自主權。"}},
-    {"id": 16, "arcana": "major", "nameZh": "XVI. 高塔", "nameEn": "The Tower", "image": "images/the-tower/card.png", "upright": {"keywords": ["突變", "打破幻象", "覺察", "重建"], "meaning": "突如其來的變化雖然震撼，卻能拆掉原本不穩固的結構，為真正適合的未來清出空間。"}, "reversed": {"keywords": ["延後面對", "內在震盪", "緩衝變化"], "meaning": "試圖維持表面和平而壓抑問題，主動調整比被動承受更能減輕衝擊。"}},
-    {"id": 17, "arcana": "major", "nameZh": "XVII. 星星", "nameEn": "The Star", "image": "images/the-star/card.png", "upright": {"keywords": ["希望", "療癒", "靈感", "澄明"], "meaning": "歷經波動後的平靜與曙光，相信自己的方向，事情正溫柔地往好的方向走。"}, "reversed": {"keywords": ["失去信心", "疲憊", "自我設限"], "meaning": "暫時看不見進展而感到氣餒，先照顧好內在能量，別太快否定自己。"}},
-    {"id": 18, "arcana": "major", "nameZh": "XVIII. 月亮", "nameEn": "The Moon", "image": "images/the-moon/card.png", "upright": {"keywords": ["迷霧", "潛意識", "不安", "感受力"], "meaning": "現階段資訊仍不夠明朗，別急著下定論，先區分直覺與過度想像的恐懼。"}, "reversed": {"keywords": ["迷霧散去", "看清真相", "釋放焦慮"], "meaning": "原本模糊或令人困惑的狀況逐漸明朗，內心的不安也隨之減輕。"}},
-    {"id": 19, "arcana": "major", "nameZh": "XIX. 太陽", "nameEn": "The Sun", "image": "images/the-sun/card.png", "upright": {"keywords": ["成功", "明朗", "活力", "喜悅"], "meaning": "充滿陽光與正向能量的好兆頭，事情將清楚展現成果，放心展現真實的自己。"}, "reversed": {"keywords": ["暫時受阻", "過度樂觀", "低調蓄力"], "meaning": "好結果只是稍晚到來，或需注意細節避免因大意而忽略小問題。"}},
-    {"id": 20, "arcana": "major", "nameZh": "XX. 審判", "nameEn": "Judgement", "image": "images/judgement/card.png", "upright": {"keywords": ["覺醒", "召喚", "總結", "重獲新生"], "meaning": "過去的經驗迎來重要總結與轉化，回應內心的呼喚將邁向更高層次。"}, "reversed": {"keywords": ["自我批判", "逃避決定", "猶豫"], "meaning": "過度懊悔過去或害怕承擔改變，放下自責才能真正往前走。"}},
-    {"id": 21, "arcana": "major", "nameZh": "XXI. 世界", "nameEn": "The World", "image": "images/the-world/card.png", "upright": {"keywords": ["圓滿", "達成目標", "整合", "新循環"], "meaning": "一個重要旅程迎來圓滿收尾，享受成果的同時也準備好迎接更寬廣的舞台。"}, "reversed": {"keywords": ["差臨門一腳", "未竟之事", "延遲收尾"], "meaning": "距離完成只剩最後細節，補齊缺口就能順利為這個階段畫下句點。"}},
-    {"id": 22, "arcana": "minor", "nameZh": "權杖王牌", "nameEn": "Ace of Wands", "image": "images/ace-of-wands/card.png", "upright": {"keywords": ["靈感爆發", "熱情起點", "行動契機"], "meaning": "一股嶄新的熱情與創意正在萌芽，把握當下衝勁跨出第一步。"}, "reversed": {"keywords": ["延遲啟動", "缺乏動力", "方向未明"], "meaning": "靈感還在醞釀階段，先釐清目標再投入精力避免三分鐘熱度。"}},
-    {"id": 23, "arcana": "minor", "nameZh": "權杖二", "nameEn": "Two of Wands", "image": "images/two-of-wands/card.png", "upright": {"keywords": ["遠見", "規劃", "跨出舒適圈"], "meaning": "站在藍圖與行動的交界點，大膽規劃未來並評估下一個拓展方向。"}, "reversed": {"keywords": ["害怕未知", "計劃停擺", "猶豫"], "meaning": "過度擔心風險而停留在安全區，縮小實驗規模有助於跨出第一步。"}},
-    {"id": 24, "arcana": "minor", "nameZh": "權杖三", "nameEn": "Three of Wands", "image": "images/three-of-wands/card.png", "upright": {"keywords": ["拓展", "遠景", "初步進展"], "meaning": "前期佈局開始展現效果，保持開闊視野，更多合作與機會正在靠近。"}, "reversed": {"keywords": ["進度延遲", "預期落差", "阻力"], "meaning": "外在配合暫時慢於預期，趁空檔微調策略能讓後續走得更穩。"}},
-    {"id": 25, "arcana": "minor", "nameZh": "權杖四", "nameEn": "Four of Wands", "image": "images/four-of-wands/card.png", "upright": {"keywords": ["慶祝", "歸屬感", "階段穩定"], "meaning": "迎來值得開心的里程碑，與重視的人分享喜悅並鞏固現有成果。"}, "reversed": {"keywords": ["短暫不安", "缺乏支持", "過渡期"], "meaning": "內在穩定感尚未完全建立，先處理好身邊小摩擦再往前推進。"}},
-    {"id": 26, "arcana": "minor", "nameZh": "權杖五", "nameEn": "Five of Wands", "image": "images/five-of-wands/card.png", "upright": {"keywords": ["競爭", "意見分歧", "磨合"], "meaning": "周圍存在不同聲音與良性競爭，保持冷靜溝通才能在混亂中脫穎而出。"}, "reversed": {"keywords": ["避免衝突", "內耗", "尋求和解"], "meaning": "紛爭開始降溫，或因過度迴避問題導致內耗，誠實表達立場更有效。"}},
-    {"id": 27, "arcana": "minor", "nameZh": "權杖六", "nameEn": "Six of Wands", "image": "images/six-of-wands/card.png", "upright": {"keywords": ["勝利", "肯定", "自信發光"], "meaning": "你的努力正獲得外界認可與掌聲，坦然接受這份成就並保持謙遜。"}, "reversed": {"keywords": ["期待落空", "自我懷疑", "過度在意評價"], "meaning": "別讓一時的評價定義你的價值，把重心拉回真正重要的目標上。"}},
-    {"id": 28, "arcana": "minor", "nameZh": "權杖七", "nameEn": "Seven of Wands", "image": "images/seven-of-wands/card.png", "upright": {"keywords": ["堅守立場", "迎戰挑戰", "勇氣"], "meaning": "雖然面臨質疑或壓力，但你佔有優勢，堅定原則就能守住成果。"}, "reversed": {"keywords": ["疲於應付", "動搖退讓", "防備過重"], "meaning": "同時應付太多戰線讓你精疲力盡，學會篩選真正值得堅持的事。"}},
-    {"id": 29, "arcana": "minor", "nameZh": "權杖八", "nameEn": "Eight of Wands", "image": "images/eight-of-wands/card.png", "upright": {"keywords": ["快速推進", "好消息", "順暢溝通"], "meaning": "停滯的局勢突然加速，近期容易收到關鍵訊息或迎來明快進展。"}, "reversed": {"keywords": ["延誤", "操之過急", "溝通誤會"], "meaning": "節奏過快容易出錯或出現資訊落差，重要決定前務必再次確認細節。"}},
-    {"id": 30, "arcana": "minor", "nameZh": "權杖九", "nameEn": "Nine of Wands", "image": "images/nine-of-wands/card.png", "upright": {"keywords": ["韌性", "最後堅持", "謹慎防備"], "meaning": "雖然已經有些疲憊，但距離終點不遠了，穩住腳步就能撐過最後一關。"}, "reversed": {"keywords": ["心力交瘁", "過度緊繃", "不願求助"], "meaning": "長期硬撐會耗損判斷力，適當放下防備、分擔壓力反而走得更遠。"}},
-    {"id": 31, "arcana": "minor", "nameZh": "權杖十", "nameEn": "Ten of Wands", "image": "images/ten-of-wands/card.png", "upright": {"keywords": ["重擔", "責任過載", "接近完成"], "meaning": "你扛下了過多任務與期待，記得區分優先順序，別把所有責任都攬在身上。"}, "reversed": {"keywords": ["釋放壓力", "學會委派", "無力負荷"], "meaning": "意識到負荷過重並開始減法生活，放下非必要負擔將恢復行動力。"}},
-    {"id": 32, "arcana": "minor", "nameZh": "權杖侍者", "nameEn": "Page of Wands", "image": "images/page-of-wands/card.png", "upright": {"keywords": ["好奇心", "新鮮訊息", "熱血探索"], "meaning": "帶著學習與實驗精神去嘗試新事物，一個令人興奮的點子即將出現。"}, "reversed": {"keywords": ["缺乏定性", "計畫空泛", "受挫分心"], "meaning": "點子很多卻容易半途而廢，先挑一件最小的事認真執行到底。"}},
-    {"id": 33, "arcana": "minor", "nameZh": "權杖騎士", "nameEn": "Knight of Wands", "image": "images/knight-of-wands/card.png", "upright": {"keywords": ["果敢行動", "冒險精神", "熱情奔放"], "meaning": "充滿衝勁與魅力的行動派能量，勇敢追逐目標但別忘了兼顧續航力。"}, "reversed": {"keywords": ["急躁衝動", "缺乏耐心", "方向跳躍"], "meaning": "一時興起容易導致中途卡關，行動前多花五分鐘思考後果會更順利。"}},
-    {"id": 34, "arcana": "minor", "nameZh": "權杖皇后", "nameEn": "Queen of Wands", "image": "images/queen-of-wands/card.png", "upright": {"keywords": ["自信魅力", "獨立溫暖", "號召力"], "meaning": "大方展現你的專業與熱情，真誠自信的氣場會自然吸引好運與貴人。"}, "reversed": {"keywords": ["自信低落", "過度好強", "情緒焦躁"], "meaning": "別因比較心態消耗自己，找回自己的步調就能重新散發光芒。"}},
-    {"id": 35, "arcana": "minor", "nameZh": "權杖國王", "nameEn": "King of Wands", "image": "images/king-of-wands/card.png", "upright": {"keywords": ["遠見領導", "魄力", "成熟掌控"], "meaning": "具備大局觀與執行力，適合主導計畫並以清晰願景帶動團隊前行。"}, "reversed": {"keywords": ["急於求成", "強勢固執", "高標準壓力"], "meaning": "對自己或他人期待過高容易緊繃，多一點傾聽與彈性會更有凝聚力。"}},
-    {"id": 36, "arcana": "minor", "nameZh": "聖杯王牌", "nameEn": "Ace of Cups", "image": "images/ace-of-cups/card.png", "upright": {"keywords": ["情感萌芽", "敞開心扉", "療癒豐沛"], "meaning": "內心湧現真誠的喜悅與情感連結，適合迎接新關係或讓心靈重新充電。"}, "reversed": {"keywords": ["壓抑感受", "情緒阻塞", "自我保護"], "meaning": "內心仍有防備而難以放鬆，先溫柔接納自己的真實情緒再向外連結。"}},
-    {"id": 37, "arcana": "minor", "nameZh": "聖杯二", "nameEn": "Two of Cups", "image": "images/two-of-cups/card.png", "upright": {"keywords": ["雙向奔赴", "默契合作", "互相尊重"], "meaning": "彼此心意相通、平等互惠的良好互動，無論在感情或合作上都很契合。"}, "reversed": {"keywords": ["溝通失衡", "誤解疏離", "期待不同"], "meaning": "雙方步調或付出暫時不對等，坦誠說出內心需求有助於修復默契。"}},
-    {"id": 38, "arcana": "minor", "nameZh": "聖杯三", "nameEn": "Three of Cups", "image": "images/three-of-cups/card.png", "upright": {"keywords": ["友誼", "歡聚慶祝", "團隊支持"], "meaning": "充滿歡笑與支持的群體氛圍，多和信任的朋友交流會帶來好心情與靈感。"}, "reversed": {"keywords": ["社交疲勞", "過度放縱", "小團體摩擦"], "meaning": "近期可能應酬過多或感到格格不入，留點安靜時間給自己會更自在。"}},
-    {"id": 39, "arcana": "minor", "nameZh": "聖杯四", "nameEn": "Four of Cups", "image": "images/four-of-cups/card.png", "upright": {"keywords": ["倦怠", "重新評估", "忽略機會"], "meaning": "對現狀感到提不起勁而陷入沉思，抬起頭看看，其實身邊已有新的好機會。"}, "reversed": {"keywords": ["走出低潮", "重拾興趣", "主動嘗試"], "meaning": "不再糾結於過去的遺憾，開始願意打開心胸接觸新的人事物。"}},
-    {"id": 40, "arcana": "minor", "nameZh": "聖杯五", "nameEn": "Five of Cups", "image": "images/five-of-cups/card.png", "upright": {"keywords": ["失落", "遺憾", "轉身看見希望"], "meaning": "難免為失去的事物感到難過，但身後仍有值得珍惜的資源與支持等著你。"}, "reversed": {"keywords": ["釋懷療癒", "接受現實", "重新出發"], "meaning": "逐漸從低落情緒中走出來，願意把注意力放回當下與未來。"}},
-    {"id": 41, "arcana": "minor", "nameZh": "聖杯六", "nameEn": "Six of Cups", "image": "images/six-of-cups/card.png", "upright": {"keywords": ["懷舊", "純真善意", "溫暖回憶"], "meaning": "舊日情誼或單純的美好回憶帶來慰藉，以真誠溫柔的態度互動會特別順心。"}, "reversed": {"keywords": ["沉溺過去", "不願長大", "準備翻篇"], "meaning": "美好的過去適合珍藏，但別讓回憶限制了現在探索新生活的腳步。"}},
-    {"id": 42, "arcana": "minor", "nameZh": "聖杯七", "nameEn": "Seven of Cups", "image": "images/seven-of-cups/card.png", "upright": {"keywords": ["選項眾多", "想像力", "迷惘幻想"], "meaning": "眼前看似有很多誘人選擇，先分清楚哪些是務實可行的，避免分散心力。"}, "reversed": {"keywords": ["回歸現實", "看清選擇", "果斷聚焦"], "meaning": "不再被華麗表象迷惑，開始篩選真正適合自己的務實方向。"}},
-    {"id": 43, "arcana": "minor", "nameZh": "聖杯八", "nameEn": "Eight of Cups", "image": "images/eight-of-cups/card.png", "upright": {"keywords": ["勇敢離開", "追尋意義", "自我成長"], "meaning": "意識到現有狀態已無法滿足內心，鼓起勇氣離開舒適圈去尋找更高價值。"}, "reversed": {"keywords": ["猶豫去留", "害怕改變", "勉強留下"], "meaning": "明明知道該往前走卻仍放不下，給自己一個明確期限做出決定。"}},
-    {"id": 44, "arcana": "minor", "nameZh": "聖杯九", "nameEn": "Nine of Cups", "image": "images/nine-of-cups/card.png", "upright": {"keywords": ["願望成真", "滿足", "享受當下"], "meaning": "內心感到踏實富足的好牌，近期容易達成心願並收穫滿滿成就感。"}, "reversed": {"keywords": ["短暫滿足", "過度貪心", "內在空虛"], "meaning": "外在條件看似不錯但內心仍覺欠缺，重新思考什麼才是真正的快樂。"}},
-    {"id": 45, "arcana": "minor", "nameZh": "聖杯十", "nameEn": "Ten of Cups", "image": "images/ten-of-cups/card.png", "upright": {"keywords": ["幸福圓滿", "情感歸屬", "和樂融融"], "meaning": "情感與生活處於溫暖和諧的狀態，彼此珍惜能讓這份幸福長久延續。"}, "reversed": {"keywords": ["理想落差", "溝通疏忽", "關係磨合"], "meaning": "別過度追求完美的表象，誠實處理小分歧更能建立真實的安全感。"}},
-    {"id": 46, "arcana": "minor", "nameZh": "聖杯侍者", "nameEn": "Page of Cups", "image": "images/page-of-cups/card.png", "upright": {"keywords": ["直覺靈感", "溫柔訊息", "感性創意"], "meaning": "保持赤子之心與細膩感受力，意想不到的溫暖消息或藝術靈感正在靠近。"}, "reversed": {"keywords": ["情緒敏感", "過度幻想", "逃避現實"], "meaning": "容易因小事影響心情，把創意落實成具體小步驟會更有踏實感。"}},
-    {"id": 47, "arcana": "minor", "nameZh": "聖杯騎士", "nameEn": "Knight of Cups", "image": "images/knight-of-cups/card.png", "upright": {"keywords": ["浪漫真誠", "優雅邀約", "追隨理想"], "meaning": "帶著溫柔與理想主義前進，適合表達心意、藝術創作或開啟友善合作。"}, "reversed": {"keywords": ["情緒起伏", "不切實際", "過度美化"], "meaning": "別只憑一時感覺做承諾，在浪漫與現實之間取得平衡才能走得長久。"}},
-    {"id": 48, "arcana": "minor", "nameZh": "聖杯皇后", "nameEn": "Queen of Cups", "image": "images/queen-of-cups/card.png", "upright": {"keywords": ["同理心", "情緒成熟", "溫柔洞察"], "meaning": "你的敏銳與體貼是最大的優勢，傾聽內心直覺的同時也記得照顧自己。"}, "reversed": {"keywords": ["情緒透支", "界線模糊", "過度吸收負能量"], "meaning": "太容易把別人的情緒往心裡放，建立健康的情感界線非常重要。"}},
-    {"id": 49, "arcana": "minor", "nameZh": "聖杯國王", "nameEn": "King of Cups", "image": "images/king-of-cups/card.png", "upright": {"keywords": ["沉穩包容", "高情商", "智慧平衡"], "meaning": "能在波動中保持冷靜與慈悲，用成熟溫和的方式處理問題最能服人。"}, "reversed": {"keywords": ["情緒壓抑", "冷漠逃避", "內心動盪"], "meaning": "表面鎮定但內心累積了不少壓力，找個安全出口適度抒發感受。"}},
-    {"id": 50, "arcana": "minor", "nameZh": "寶劍王牌", "nameEn": "Ace of Swords", "image": "images/ace-of-swords/card.png", "upright": {"keywords": ["思路清晰", "突破盲點", "果斷真相"], "meaning": "靈光一閃看清問題核心，適合用清晰邏輯做出果斷決定並斬斷雜訊。"}, "reversed": {"keywords": ["思緒混亂", "溝通不良", "猶豫模糊"], "meaning": "資訊不足或想法打結，先寫下重點釐清脈絡再對外表達。"}},
-    {"id": 51, "arcana": "minor", "nameZh": "寶劍二", "nameEn": "Two of Swords", "image": "images/two-of-swords/card.png", "upright": {"keywords": ["僵局", "逃避抉擇", "理性與感性拉扯"], "meaning": "面對兩個都不容易的選項而暫時按兵不動，蒐集更多事實就能打破僵局。"}, "reversed": {"keywords": ["真相浮現", "不再逃避", "資訊過載"], "meaning": "蒙住雙眼的布條正在解開，雖然決定不容易，但看清現況就能前進。"}},
-    {"id": 52, "arcana": "minor", "nameZh": "寶劍三", "nameEn": "Three of Swords", "image": "images/three-of-swords/card.png", "upright": {"keywords": ["心痛", "直面真相", "情緒釋放"], "meaning": "某些事實或言語帶來了刺痛感，允許自己誠實難過，痛過之後就是療癒的開始。"}, "reversed": {"keywords": ["傷口癒合", "放下執念", "逐漸復原"], "meaning": "最難熬的階段正在過去，別再反覆咀嚼舊傷，讓心慢慢恢復平靜。"}},
-    {"id": 53, "arcana": "minor", "nameZh": "寶劍四", "nameEn": "Four of Swords", "image": "images/four-of-swords/card.png", "upright": {"keywords": ["休養生息", "暫停充電", "靜心沉澱"], "meaning": "大腦與身心都需要好好休息，暫時關掉雜音、睡場好覺後再出發。"}, "reversed": {"keywords": ["過度勞累", "被迫停下", "準備復出"], "meaning": "再撐下去容易效率低落，主動安排空白時間，或代表休整完畢即將回歸。"}},
-    {"id": 54, "arcana": "minor", "nameZh": "寶劍五", "nameEn": "Five of Swords", "image": "images/five-of-swords/card.png", "upright": {"keywords": ["爭執", "兩敗俱傷", "策略退讓"], "meaning": "贏了口舌卻可能傷了關係，評估這場爭論是否真的值得投入心力。"}, "reversed": {"keywords": ["放下對立", "尋求和解", "結束內耗"], "meaning": "衝突開始尋找台階下，選擇把精力留給未來比計較輸贏更有意義。"}},
-    {"id": 55, "arcana": "minor", "nameZh": "寶劍六", "nameEn": "Six of Swords", "image": "images/six-of-swords/card.png", "upright": {"keywords": ["平靜過渡", "離開風暴", "緩步向前"], "meaning": "正逐步離開混亂或不舒服的環境，雖然還帶著一點不捨，但前方更平穩。"}, "reversed": {"keywords": ["行李過重", "抗拒離開", "過渡延遲"], "meaning": "舊情緒仍拉扯著腳步，放下不必要的包袱才能順利前往下一個階段。"}},
-    {"id": 56, "arcana": "minor", "nameZh": "寶劍七", "nameEn": "Seven of Swords", "image": "images/seven-of-swords/card.png", "upright": {"keywords": ["機智策略", "獨立行事", "留意細節"], "meaning": "需要靈活運用聰明策略解決難題，同時也要留意周圍資訊是否完全透明。"}, "reversed": {"keywords": ["坦白面對", "策略失效", "重新檢視"], "meaning": "走捷徑反而容易露餡或留下隱患，選擇坦蕩直接的方式最穩妥。"}},
-    {"id": 57, "arcana": "minor", "nameZh": "寶劍八", "nameEn": "Eight of Swords", "image": "images/eight-of-swords/card.png", "upright": {"keywords": ["自我設限", "焦慮受困", "盲點"], "meaning": "覺得進退兩難多半源於內心擔憂，其實外在限制沒你想的那麼嚴密。"}, "reversed": {"keywords": ["鬆綁解套", "重拾主動", "看清出路"], "meaning": "開始打破悲觀念頭，主動跨出小小一步就會發現路比想像中寬廣。"}},
-    {"id": 58, "arcana": "minor", "nameZh": "寶劍九", "nameEn": "Nine of Swords", "image": "images/nine-of-swords/card.png", "upright": {"keywords": ["焦慮失眠", "過度擔憂", "內心壓力"], "meaning": "腦中反覆放大最壞情況讓你倍感煎熬，把擔憂寫下來並與人聊聊會減輕很多。"}, "reversed": {"keywords": ["焦慮緩解", "看清現實", "尋求支持"], "meaning": "噩夢般的緊繃感正在退散，現實其實遠比腦中想像的更容易處理。"}},
-    {"id": 59, "arcana": "minor", "nameZh": "寶劍十", "nameEn": "Ten of Swords", "image": "images/ten-of-swords/card.png", "upright": {"keywords": ["谷底終結", "徹底放手", "黎明將至"], "meaning": "最辛苦的循環已經到達盡頭，事情不會更糟了，遠方的曙光正準備升起。"}, "reversed": {"keywords": ["觸底反彈", "逐步復原", "避免重複消耗"], "meaning": "正從低谷中慢慢站起來，記取這次的經驗就能避開同樣的消耗。"}},
-    {"id": 60, "arcana": "minor", "nameZh": "寶劍侍者", "nameEn": "Page of Swords", "image": "images/page-of-swords/card.png", "upright": {"keywords": ["求知欲", "敏銳觀察", "新想法"], "meaning": "思維靈活且充滿好奇心，適合主動蒐集資料、學習新技能或提出尖銳見解。"}, "reversed": {"keywords": ["言詞急躁", "流言干擾", "過度分析"], "meaning": "說話前多留點緩衝空間，避免在還沒查證完整前就急著下結論。"}},
-    {"id": 61, "arcana": "minor", "nameZh": "寶劍騎士", "nameEn": "Knight of Swords", "image": "images/knight-of-swords/card.png", "upright": {"keywords": ["直率果決", "高速執行", "犀利突破"], "meaning": "以極高效率直奔目標，適合處理需要當機立斷的任務，但記得留意他人感受。"}, "reversed": {"keywords": ["魯莽衝撞", "思慮欠周", "口角摩擦"], "meaning": "速度太快容易忽略關鍵細節或語氣太衝，先深呼吸再行動會更順利。"}},
-    {"id": 62, "arcana": "minor", "nameZh": "寶劍皇后", "nameEn": "Queen of Swords", "image": "images/queen-of-swords/card.png", "upright": {"keywords": ["獨立清醒", "客觀界線", "精準判斷"], "meaning": "以清晰理性與誠實標準看待問題，不拖泥帶水的態度能幫你避開麻煩。"}, "reversed": {"keywords": ["過於苛刻", "防備心強", "情感抽離"], "meaning": "理性固然重要，但太過嚴厲容易讓自己或身邊的人倍感壓力，適度放軟語氣。"}},
-    {"id": 63, "arcana": "minor", "nameZh": "寶劍國王", "nameEn": "King of Swords", "image": "images/king-of-swords/card.png", "upright": {"keywords": ["專業權威", "邏輯思維", "公正決策"], "meaning": "依靠專業知識、客觀數據與清晰原則行事，是做重要規劃與談判的最佳狀態。"}, "reversed": {"keywords": ["過度主觀", "冷酷批判", "思維僵化"], "meaning": "小心落入自以為是的盲點，多聽取不同角度的意見能讓決策更周全。"}},
-    {"id": 64, "arcana": "minor", "nameZh": "星幣王牌", "nameEn": "Ace of Pentacles", "image": "images/ace-of-pentacles/card.png", "upright": {"keywords": ["務實契機", "資源豐盛", "穩健起步"], "meaning": "一個具體且有價值的機會正在出現，無論在學業、工作或財務上都很值得把握。"}, "reversed": {"keywords": ["錯失良機", "規劃不足", "進度緩慢"], "meaning": "基礎準備還不夠扎實，先把細節與資源盤點清楚再投入會更安心。"}},
-    {"id": 65, "arcana": "minor", "nameZh": "星幣二", "nameEn": "Two of Pentacles", "image": "images/two-of-pentacles/card.png", "upright": {"keywords": ["靈活平衡", "多工協調", "彈性應變"], "meaning": "同時兼顧多項任務仍能維持節奏，保持彈性並隨時微調時間分配即可過關。"}, "reversed": {"keywords": ["顧此失彼", "時間吃緊", "失衡混亂"], "meaning": "手邊事情塞太滿快要超載，先暫緩次要項目把核心任務穩住。"}},
-    {"id": 66, "arcana": "minor", "nameZh": "星幣三", "nameEn": "Three of Pentacles", "image": "images/three-of-pentacles/card.png", "upright": {"keywords": ["團隊協作", "專業精進", "品質肯定"], "meaning": "各司其職的合作將帶來出色成果，虛心交流專業意見會讓作品更上一層樓。"}, "reversed": {"keywords": ["分工不清", "配合卡關", "缺乏共識"], "meaning": "團隊溝通或目標對齊出現落差，花點時間重新確認每個人負責的進度。"}},
-    {"id": 67, "arcana": "minor", "nameZh": "星幣四", "nameEn": "Four of Pentacles", "image": "images/four-of-pentacles/card.png", "upright": {"keywords": ["穩固守成", "安全感", "謹慎控管"], "meaning": "注重保護既有資源與穩定度，但在守成之餘也別因過度保守而錯失成長機會。"}, "reversed": {"keywords": ["過度緊抓", "財務鬆動", "學會放手"], "meaning": "過度焦慮失去反而讓自己綁手綁腳，適度分享與流通能帶來新的資源。"}},
-    {"id": 68, "arcana": "minor", "nameZh": "星幣五", "nameEn": "Five of Pentacles", "image": "images/five-of-pentacles/card.png", "upright": {"keywords": ["資源吃緊", "孤立無援", "尋求協助"], "meaning": "暫時感受到壓力或匱乏，但溫暖與支援就在不遠處，別不好意思開口求助。"}, "reversed": {"keywords": ["走出困境", "狀況回暖", "重新站穩"], "meaning": "最緊繃的階段正在過去，逐步找到解方並慢慢恢復安全感與資源。"}},
-    {"id": 69, "arcana": "minor", "nameZh": "星幣六", "nameEn": "Six of Pentacles", "image": "images/six-of-pentacles/card.png", "upright": {"keywords": ["互惠分享", "慷慨支持", "資源平衡"], "meaning": "付出與收穫處於健康流動的狀態，適時幫助他人或接受善意都會帶來正向循環。"}, "reversed": {"keywords": ["付出失衡", "附帶條件", "不對等關係"], "meaning": "留意是否單方面透支自己，建立公平合理的界線才能維持長久關係。"}},
-    {"id": 70, "arcana": "minor", "nameZh": "星幣七", "nameEn": "Seven of Pentacles", "image": "images/seven-of-pentacles/card.png", "upright": {"keywords": ["耐心耕耘", "階段檢視", "長期投資"], "meaning": "努力正在慢慢累積成效，現在適合停下來盤點方向並給成果多一點熟成時間。"}, "reversed": {"keywords": ["缺乏耐心", "回報緩慢", "調整策略"], "meaning": "別因還沒立刻看到收穫就放棄，檢視方法是否需要微調以提高效率。"}},
-    {"id": 71, "arcana": "minor", "nameZh": "星幣八", "nameEn": "Eight of Pentacles", "image": "images/eight-of-pentacles/card.png", "upright": {"keywords": ["專注打磨", "職人精神", "穩定進步"], "meaning": "踏實做好每一個細節就是最強的捷徑，持續精進技能很快就能看到明顯成長。"}, "reversed": {"keywords": ["感到枯燥", "追求完美過頭", "分心敷衍"], "meaning": "重複作業容易讓人疲乏，重新找回初衷或調整節奏能避免品質下滑。"}},
-    {"id": 72, "arcana": "minor", "nameZh": "星幣九", "nameEn": "Nine of Pentacles", "image": "images/nine-of-pentacles/card.png", "upright": {"keywords": ["獨立豐足", "自律成果", "優雅享受"], "meaning": "靠自己一步步累積出的穩定與質感生活，好好犒賞自己這段時間的努力。"}, "reversed": {"keywords": ["過度勞累", "依賴外界", "缺乏自信"], "meaning": "別只顧著忙碌而忘了享受成果，同時檢視資源配置是否維持了獨立自主。"}},
-    {"id": 73, "arcana": "minor", "nameZh": "星幣十", "nameEn": "Ten of Pentacles", "image": "images/ten-of-pentacles/card.png", "upright": {"keywords": ["長遠穩固", "豐盛傳承", "安全歸屬"], "meaning": "成果扎實且具長遠價值，適合建立長期基礎並與家人、夥伴共享穩定生活。"}, "reversed": {"keywords": ["短視近利", "根基不穩", "溝通分歧"], "meaning": "比起追求快速收割，先修補長期規劃或家庭溝通中的小裂縫更為重要。"}},
-    {"id": 74, "arcana": "minor", "nameZh": "星幣侍者", "nameEn": "Page of Pentacles", "image": "images/page-of-pentacles/card.png", "upright": {"keywords": ["踏實學習", "新機會", "專注起步"], "meaning": "帶著認真務實的態度展開學習或新專案，只要按部就班就會有扎實收穫。"}, "reversed": {"keywords": ["缺乏執行力", "拖延分心", "目標過大"], "meaning": "想法不錯但遲遲沒動手，把目標拆成每天都能完成的小任務會容易許多。"}},
-    {"id": 75, "arcana": "minor", "nameZh": "星幣騎士", "nameEn": "Knight of Pentacles", "image": "images/knight-of-pentacles/card.png", "upright": {"keywords": ["穩健可靠", "持之以恆", "按部就班"], "meaning": "雖然速度不算最快，但每一步都踩得非常穩，靠耐心與責任感就能笑到最後。"}, "reversed": {"keywords": ["固執呆板", "進度停滯", "缺乏變通"], "meaning": "過度照本宣科容易錯失靈活解方，適度加入一點新做法能打破沉悶。"}},
-    {"id": 76, "arcana": "minor", "nameZh": "星幣皇后", "nameEn": "Queen of Pentacles", "image": "images/queen-of-pentacles/card.png", "upright": {"keywords": ["務實溫暖", "照顧資源", "生活美學"], "meaning": "兼顧效率與生活品質的好狀態，懂得善用資源並在溫暖踏實中創造價值。"}, "reversed": {"keywords": ["過度操心", "忽略自我照顧", "生活失衡"], "meaning": "忙著照顧大小事務卻忘了留時間給自己，先安頓好日常作息與身心狀態。"}},
-    {"id": 77, "arcana": "minor", "nameZh": "星幣國王", "nameEn": "King of Pentacles", "image": "images/king-of-pentacles/card.png", "upright": {"keywords": ["穩重豐盛", "務實掌控", "可靠成就"], "meaning": "成熟穩健且具備高度執行力，能將想法轉化為具體成果並帶來長久安心感。"}, "reversed": {"keywords": ["過於保守", "執著物質", "抗拒變動"], "meaning": "過度在意掌控與得失容易顯得僵硬，適度放寬標準會讓局勢更有彈性。"}}
-  ]
+  {
+    "id": 0,
+    "nameZh": "愚者",
+    "nameEn": "The Fool",
+    "image": "images/00.png",
+    "upright": {
+      "keywords": [
+        "新的開始",
+        "冒險",
+        "純真",
+        "自由"
+      ],
+      "meaning": "代表一段全新的旅程即將展開，放下過度擔憂，保持開放與好奇心去探索未知的機會。"
+    },
+    "reversed": {
+      "keywords": [
+        "魯莽",
+        "逃避責任",
+        "缺乏計畫",
+        "盲目"
+      ],
+      "meaning": "提醒你目前可能過於衝動或缺乏周全規劃，行動前需要多評估現實風險，避免盲目跟隨。"
+    }
+  },
+  {
+    "id": 1,
+    "nameZh": "魔術師",
+    "nameEn": "The Magician",
+    "image": "images/01.png",
+    "upright": {
+      "keywords": [
+        "創造力",
+        "行動力",
+        "資源整合",
+        "顯化"
+      ],
+      "meaning": "你手中已經具備達成目標所需的所有資源與能力，現在正是將想法化為實際行動的最佳時機。"
+    },
+    "reversed": {
+      "keywords": [
+        "溝通不良",
+        "欺騙",
+        "能力受阻",
+        "缺乏自信"
+      ],
+      "meaning": "暗示可能存在資訊不透明、過度誇大或資源分散的情況，需留意誤判情勢或自我懷疑。"
+    }
+  },
+  {
+    "id": 2,
+    "nameZh": "女祭司",
+    "nameEn": "The High Priestess",
+    "image": "images/02.png",
+    "upright": {
+      "keywords": [
+        "直覺",
+        "內在智慧",
+        "靜觀其變",
+        "神秘"
+      ],
+      "meaning": "答案其實早已在你的內心深處，建議放慢外在行動，傾聽直覺與潛意識給你的真實訊號。"
+    },
+    "reversed": {
+      "keywords": [
+        "忽略直覺",
+        "情緒壓抑",
+        "表面膚淺",
+        "秘密曝光"
+      ],
+      "meaning": "你可能過度依賴他人意見而忽略內心聲音，或有隱藏的秘密與不安情緒正在浮上檯面。"
+    }
+  },
+  {
+    "id": 3,
+    "nameZh": "皇后",
+    "nameEn": "The Empress",
+    "image": "images/03.png",
+    "upright": {
+      "keywords": [
+        "豐盛",
+        "滋養",
+        "創造",
+        "感性"
+      ],
+      "meaning": "象徵充滿愛、美感與豐收的能量，適合投入創作、經營關係，並好好照顧自己的身心需求。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度依賴",
+        "創意枯竭",
+        "忽略自我",
+        "情緒化"
+      ],
+      "meaning": "提醒你在付出關懷的同時別忘了設定界線，避免過度溺愛、佔有慾過強或因忙碌而耗盡能量。"
+    }
+  },
+  {
+    "id": 4,
+    "nameZh": "皇帝",
+    "nameEn": "The Emperor",
+    "image": "images/04.png",
+    "upright": {
+      "keywords": [
+        "權威",
+        "秩序",
+        "穩定",
+        "領導力"
+      ],
+      "meaning": "需要建立清晰的規則、結構與界線，透過理性決策與自律執行來掌握局勢並取得穩定成果。"
+    },
+    "reversed": {
+      "keywords": [
+        "專制控制",
+        "固執己見",
+        "缺乏彈性",
+        "逃避責任"
+      ],
+      "meaning": "過度強硬或死守舊規反而會造成阻力，試著放下控制慾，或檢視是否對重要事務缺乏承擔。"
+    }
+  },
+  {
+    "id": 5,
+    "nameZh": "教皇",
+    "nameEn": "The Hierophant",
+    "image": "images/05.png",
+    "upright": {
+      "keywords": [
+        "傳統",
+        "學習",
+        "精神指引",
+        "體制"
+      ],
+      "meaning": "依循既有規範、尋求前輩或專業導師的建議，能幫助你穩健地找到方向並獲得群體認同。"
+    },
+    "reversed": {
+      "keywords": [
+        "打破常規",
+        "盲從權威",
+        "思想僵化",
+        "叛逆"
+      ],
+      "meaning": "現有的傳統框架可能已不再適合你，需要獨立思考，不要因為害怕不同而盲目迎合他人期待。"
+    }
+  },
+  {
+    "id": 6,
+    "nameZh": "戀人",
+    "nameEn": "The Lovers",
+    "image": "images/06.png",
+    "upright": {
+      "keywords": [
+        "選擇",
+        "和諧",
+        "關係連結",
+        "價值觀契合"
+      ],
+      "meaning": "代表重要的抉擇與真誠的連結，無論是感情或合作，跟隨內心真正重視的價值觀做出決定。"
+    },
+    "reversed": {
+      "keywords": [
+        "關係失衡",
+        "猶豫不決",
+        "價值觀衝突",
+        "逃避選擇"
+      ],
+      "meaning": "面臨兩難局面或溝通出現裂痕，提醒你先釐清自己真正想要什麼，別為了討好而妥協。"
+    }
+  },
+  {
+    "id": 7,
+    "nameZh": "戰車",
+    "nameEn": "The Chariot",
+    "image": "images/07.png",
+    "upright": {
+      "keywords": [
+        "勝利",
+        "意志力",
+        "克服困難",
+        "前進"
+      ],
+      "meaning": "憑藉堅定的決心與高度專注，你能駕馭對立的力量並突破眼前障礙，朝目標快速推進。"
+    },
+    "reversed": {
+      "keywords": [
+        "失控",
+        "方向迷失",
+        "急躁冒進",
+        "受阻停滯"
+      ],
+      "meaning": "內在想法與外在行動步調不一致，建議先暫停腳步重新校準方向，避免因衝動而偏離軌道。"
+    }
+  },
+  {
+    "id": 8,
+    "nameZh": "力量",
+    "nameEn": "Strength",
+    "image": "images/08.png",
+    "upright": {
+      "keywords": [
+        "溫柔的堅定",
+        "勇氣",
+        "耐心",
+        "內在力量"
+      ],
+      "meaning": "真正的力量來自內心的平靜與包容，用耐心與同理心去化解衝突，遠比強硬對抗更有效。"
+    },
+    "reversed": {
+      "keywords": [
+        "自我懷疑",
+        "軟弱退縮",
+        "情緒失控",
+        "缺乏耐心"
+      ],
+      "meaning": "近期可能感到信心動搖或容易被恐懼牽著走，試著接納自己的脆弱，慢慢找回內在穩定。"
+    }
+  },
+  {
+    "id": 9,
+    "nameZh": "隱者",
+    "nameEn": "The Hermit",
+    "image": "images/09.png",
+    "upright": {
+      "keywords": [
+        "內省",
+        "獨處",
+        "尋求真理",
+        "沉澱"
+      ],
+      "meaning": "暫時抽離喧囂的外界環境，給自己一段安靜獨處的時間思考與沉澱，能看清事情的本質。"
+    },
+    "reversed": {
+      "keywords": [
+        "孤立封閉",
+        "逃避現實",
+        "過度退縮",
+        "拒絕幫助"
+      ],
+      "meaning": "過度封閉自己可能演變成孤單或逃避問題，適時向外尋求交流與支持，能幫你走出盲點。"
+    }
+  },
+  {
+    "id": 10,
+    "nameZh": "命運之輪",
+    "nameEn": "Wheel of Fortune",
+    "image": "images/10.png",
+    "upright": {
+      "keywords": [
+        "轉折點",
+        "好運",
+        "順應變化",
+        "契機"
+      ],
+      "meaning": "局勢正迎來關鍵的順風轉折，保持彈性並把握眼前出現的新機會，事情將往好的方向推進。"
+    },
+    "reversed": {
+      "keywords": [
+        "運勢低迷",
+        "抗拒改變",
+        "突發阻礙",
+        "重複循環"
+      ],
+      "meaning": "計畫可能出現預期外的延遲或反覆，與其強求控制結果，不如把這段時期視為調整體質的過程。"
+    }
+  },
+  {
+    "id": 11,
+    "nameZh": "正義",
+    "nameEn": "Justice",
+    "image": "images/11.png",
+    "upright": {
+      "keywords": [
+        "公平",
+        "因果",
+        "理性判斷",
+        "誠實"
+      ],
+      "meaning": "所有付出與選擇都會得到客觀公正的回應，保持誠實與理性權衡利弊，做出負責任的決定。"
+    },
+    "reversed": {
+      "keywords": [
+        "不公平",
+        "偏見",
+        "逃避後果",
+        "猶豫不決"
+      ],
+      "meaning": "提醒你檢視看待事情的角度是否客觀，避免因情緒偏見做出誤判，或因怕麻煩而拖延決定。"
+    }
+  },
+  {
+    "id": 12,
+    "nameZh": "倒吊人",
+    "nameEn": "The Hanged Man",
+    "image": "images/12.png",
+    "upright": {
+      "keywords": [
+        "換位思考",
+        "暫停等待",
+        "放下執念",
+        "新視角"
+      ],
+      "meaning": "目前適合暫緩腳步、換個角度重新審視處境，看似停滯的等待期其實正在累積重要的領悟。"
+    },
+    "reversed": {
+      "keywords": [
+        "無謂犧牲",
+        "鑽牛角尖",
+        "拖延停滯",
+        "抗拒放下"
+      ],
+      "meaning": "你可能正執著於已經行不通的做法，試著放手不再執著，才能打破僵局迎來新的空間。"
+    }
+  },
+  {
+    "id": 13,
+    "nameZh": "死神",
+    "nameEn": "Death",
+    "image": "images/13.png",
+    "upright": {
+      "keywords": [
+        "結束與重生",
+        "徹底轉變",
+        "告別過去",
+        "蛻變"
+      ],
+      "meaning": "某個階段已經走到盡頭，勇敢放下不再適合的人事物，才能為全新的生命篇章騰出空間。"
+    },
+    "reversed": {
+      "keywords": [
+        "抗拒結束",
+        "停滯不前",
+        "恐懼改變",
+        "拖泥帶水"
+      ],
+      "meaning": "因為害怕未知而緊抓著過去不放，反而延長了痛苦，接納改變是展開新局的必經之路。"
+    }
+  },
+  {
+    "id": 14,
+    "nameZh": "節制",
+    "nameEn": "Temperance",
+    "image": "images/14.png",
+    "upright": {
+      "keywords": [
+        "平衡",
+        "調和",
+        "耐心",
+        "循序漸進"
+      ],
+      "meaning": "透過溝通協調與適度調整，你能將不同的想法與資源融合得恰到好處，找到最舒服的節奏。"
+    },
+    "reversed": {
+      "keywords": [
+        "失衡",
+        "過度極端",
+        "缺乏耐心",
+        "溝通不順"
+      ],
+      "meaning": "生活或情緒可能出現過度傾斜的狀態，提醒你重新分配時間與精力，避免走極端。"
+    }
+  },
+  {
+    "id": 15,
+    "nameZh": "惡魔",
+    "nameEn": "The Devil",
+    "image": "images/15.png",
+    "upright": {
+      "keywords": [
+        "束縛",
+        "執念",
+        "誘惑",
+        "物質依賴"
+      ],
+      "meaning": "留意是否被短期的誘惑、焦慮或負面習慣困住，其實鎖鏈並未上鎖，你有能力選擇掙脫。"
+    },
+    "reversed": {
+      "keywords": [
+        "覺醒掙脫",
+        "打破束縛",
+        "看清真相",
+        "重獲自由"
+      ],
+      "meaning": "你正開始意識到問題的根源並準備擺脫不健康的依賴，繼續保持覺察就能徹底走出陰影。"
+    }
+  },
+  {
+    "id": 16,
+    "nameZh": "高塔",
+    "nameEn": "The Tower",
+    "image": "images/16.png",
+    "upright": {
+      "keywords": [
+        "突發劇變",
+        "打破假象",
+        "覺醒",
+        "重建"
+      ],
+      "meaning": "原本看似穩固的架構可能面臨意外衝擊，雖然過程震撼，但卻能清除虛假並重建更真實的基礎。"
+    },
+    "reversed": {
+      "keywords": [
+        "勉強維持",
+        "延遲危機",
+        "恐懼變動",
+        "逐步調整"
+      ],
+      "meaning": "試圖掩蓋問題只會累積更大的壓力，主動面對並調整不穩固的部分，能將衝擊降到最低。"
+    }
+  },
+  {
+    "id": 17,
+    "nameZh": "星星",
+    "nameEn": "The Star",
+    "image": "images/17.png",
+    "upright": {
+      "keywords": [
+        "希望",
+        "療癒",
+        "靈感",
+        "平靜"
+      ],
+      "meaning": "經歷風雨後的寧靜與希望正在降臨，保持真誠與樂觀，你的努力與靈感將指引你走向光明。"
+    },
+    "reversed": {
+      "keywords": [
+        "信心動搖",
+        "失望悲觀",
+        "靈感枯竭",
+        "自我設限"
+      ],
+      "meaning": "暫時看不到成果讓你感到有些沮喪，別忘了給自己多一點信任與休息，希望依然存在。"
+    }
+  },
+  {
+    "id": 18,
+    "nameZh": "月亮",
+    "nameEn": "The Moon",
+    "image": "images/18.png",
+    "upright": {
+      "keywords": [
+        "不安",
+        "迷惘",
+        "潛意識",
+        "表象迷惑"
+      ],
+      "meaning": "現階段資訊尚不明朗，容易產生過度想像與焦慮，建議先觀察而不急著下定論，靜待迷霧散去。"
+    },
+    "reversed": {
+      "keywords": [
+        "迷霧散去",
+        "真相大白",
+        "克服恐懼",
+        "思路清晰"
+      ],
+      "meaning": "先前讓你感到困惑或不安的因素正逐漸明朗，直覺與理性將幫助你看清事情的真實面貌。"
+    }
+  },
+  {
+    "id": 19,
+    "nameZh": "太陽",
+    "nameEn": "The Sun",
+    "image": "images/19.png",
+    "upright": {
+      "keywords": [
+        "成功",
+        "活力",
+        "明朗",
+        "喜悅"
+      ],
+      "meaning": "充滿陽光與正向能量的一張牌，代表事情發展清晰順利，展現自信與熱情就能收穫豐碩成果。"
+    },
+    "reversed": {
+      "keywords": [
+        "暫時陰霾",
+        "過度樂觀",
+        "精力分散",
+        "延遲成功"
+      ],
+      "meaning": "整體方向依然正面，但可能因為過度自信或細節疏忽而稍有延遲，調整步調後依然會迎來好消息。"
+    }
+  },
+  {
+    "id": 20,
+    "nameZh": "審判",
+    "nameEn": "Judgement",
+    "image": "images/20.png",
+    "upright": {
+      "keywords": [
+        "覺醒",
+        "召喚",
+        "總結評估",
+        "重生"
+      ],
+      "meaning": "過去的努力與經驗正在匯聚成關鍵的決定時刻，聽從內心的召喚做出果斷回應，迎向全新階段。"
+    },
+    "reversed": {
+      "keywords": [
+        "自我懷疑",
+        "猶豫不決",
+        "忽略警訊",
+        "停留在過去"
+      ],
+      "meaning": "因為害怕犯錯或過度在意他人評價而遲遲不敢行動，放下過去的包袱才能迎接新機會。"
+    }
+  },
+  {
+    "id": 21,
+    "nameZh": "世界",
+    "nameEn": "The World",
+    "image": "images/21.png",
+    "upright": {
+      "keywords": [
+        "圓滿達成",
+        "整合",
+        "里程碑",
+        "新循環"
+      ],
+      "meaning": "象徵一個重要階段的圓滿成功與整合，肯定自己的付出並享受成果，同時準備邁向更高層次的旅程。"
+    },
+    "reversed": {
+      "keywords": [
+        "差臨門一腳",
+        "缺乏收尾",
+        "未竟之事",
+        "尋求完整"
+      ],
+      "meaning": "距離目標只剩最後一步，檢視還有哪些細節尚未完成，把收尾工作做好就能迎來圓滿結局。"
+    }
+  },
+  {
+    "id": 22,
+    "nameZh": "權杖王牌",
+    "nameEn": "Ace of Wands",
+    "image": "images/22.png",
+    "upright": {
+      "keywords": [
+        "新契機",
+        "潛力啟動",
+        "純粹能量"
+      ],
+      "meaning": "在行動、熱情與創造力領域出現全新的開端與機會，把握這股初始能量積極投入。"
+    },
+    "reversed": {
+      "keywords": [
+        "錯失良機",
+        "能量受阻",
+        "準備不足"
+      ],
+      "meaning": "在行動、熱情與創造力方面的啟動較為緩慢，建議先打好基礎再行動。"
+    }
+  },
+  {
+    "id": 23,
+    "nameZh": "權杖二",
+    "nameEn": "Two of Wands",
+    "image": "images/23.png",
+    "upright": {
+      "keywords": [
+        "選擇規劃",
+        "平衡協調",
+        "初步合作"
+      ],
+      "meaning": "需要在行動、熱情與創造力上做出規劃與權衡，保持開放態度能找到最佳平衡點。"
+    },
+    "reversed": {
+      "keywords": [
+        "猶豫不決",
+        "溝通失衡",
+        "計畫延宕"
+      ],
+      "meaning": "在行動、熱情與創造力上容易陷入兩難或缺乏共識，先釐清核心優先順序。"
+    }
+  },
+  {
+    "id": 24,
+    "nameZh": "權杖三",
+    "nameEn": "Three of Wands",
+    "image": "images/24.png",
+    "upright": {
+      "keywords": [
+        "初步成果",
+        "團隊協作",
+        "拓展視野"
+      ],
+      "meaning": "行動、熱情與創造力方面的努力開始看見初步進展，適合透過合作擴大發展空間。"
+    },
+    "reversed": {
+      "keywords": [
+        "進度落後",
+        "協作分歧",
+        "預期落差"
+      ],
+      "meaning": "行動、熱情與創造力的推進遇到小幅阻礙，需重新調整與他人的分工溝通。"
+    }
+  },
+  {
+    "id": 25,
+    "nameZh": "權杖四",
+    "nameEn": "Four of Wands",
+    "image": "images/25.png",
+    "upright": {
+      "keywords": [
+        "穩定基礎",
+        "階段慶祝",
+        "安全感"
+      ],
+      "meaning": "行動、熱情與創造力進入相對穩固和諧的階段，適合享受當下成果並鞏固現有基礎。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度安逸",
+        "抗拒變動",
+        "內在不安"
+      ],
+      "meaning": "過於追求行動、熱情與創造力的穩定可能限制了成長，適時踏出舒適圈會更好。"
+    }
+  },
+  {
+    "id": 26,
+    "nameZh": "權杖五",
+    "nameEn": "Five of Wands",
+    "image": "images/26.png",
+    "upright": {
+      "keywords": [
+        "競爭衝突",
+        "考驗磨合",
+        "突破瓶頸"
+      ],
+      "meaning": "行動、熱情與創造力方面面臨意見分歧或競爭壓力，把挑戰視為檢視實力的成長契機。"
+    },
+    "reversed": {
+      "keywords": [
+        "化解衝突",
+        "逃避問題",
+        "內耗疲憊"
+      ],
+      "meaning": "試著從無謂的爭執中抽身，避免在行動、熱情與創造力上消耗過多不必要的精力。"
+    }
+  },
+  {
+    "id": 27,
+    "nameZh": "權杖六",
+    "nameEn": "Six of Wands",
+    "image": "images/27.png",
+    "upright": {
+      "keywords": [
+        "獲得肯定",
+        "順利推進",
+        "和諧互助"
+      ],
+      "meaning": "你在行動、熱情與創造力上的付出獲得周遭認可與支持，整體局勢朝正向順利發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "信心動搖",
+        "延遲回報",
+        "過度在意評價"
+      ],
+      "meaning": "短期內在行動、熱情與創造力上可能還沒看到預期掌聲，專注於自身累積更重要。"
+    }
+  },
+  {
+    "id": 28,
+    "nameZh": "權杖七",
+    "nameEn": "Seven of Wands",
+    "image": "images/28.png",
+    "upright": {
+      "keywords": [
+        "堅守立場",
+        "評估策略",
+        "持續投入"
+      ],
+      "meaning": "面對行動、熱情與創造力的考驗需要保持耐心與信念，穩住陣腳就能守住既有成果。"
+    },
+    "reversed": {
+      "keywords": [
+        "感到疲乏",
+        "方向動搖",
+        "缺乏堅持"
+      ],
+      "meaning": "在行動、熱情與創造力上容易產生想放棄或分心的念頭，重新聚焦核心目標即可。"
+    }
+  },
+  {
+    "id": 29,
+    "nameZh": "權杖八",
+    "nameEn": "Eight of Wands",
+    "image": "images/29.png",
+    "upright": {
+      "keywords": [
+        "快速進展",
+        "專注執行",
+        "行動加速"
+      ],
+      "meaning": "行動、熱情與創造力的發展進入高效率推進期，把握節奏全力以赴能迅速看見成效。"
+    },
+    "reversed": {
+      "keywords": [
+        "急躁出錯",
+        "停滯延誤",
+        "步調混亂"
+      ],
+      "meaning": "行動、熱情與創造力的節奏容易被打亂，放慢速度檢查細節能避免不必要的失誤。"
+    }
+  },
+  {
+    "id": 30,
+    "nameZh": "權杖九",
+    "nameEn": "Nine of Wands",
+    "image": "images/30.png",
+    "upright": {
+      "keywords": [
+        "接近完成",
+        "累積實力",
+        "謹慎防備"
+      ],
+      "meaning": "在行動、熱情與創造力上已經累積了深厚基礎與經驗，保持最後的謹慎就能迎來收穫。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度防備",
+        "壓力過大",
+        "力不從心"
+      ],
+      "meaning": "對行動、熱情與創造力抱持過多擔憂反而造成緊繃，適度放鬆與信任過程會更順利。"
+    }
+  },
+  {
+    "id": 31,
+    "nameZh": "權杖十",
+    "nameEn": "Ten of Wands",
+    "image": "images/31.png",
+    "upright": {
+      "keywords": [
+        "階段圓滿",
+        "承擔責任",
+        "成果總結"
+      ],
+      "meaning": "行動、熱情與創造力迎來重要的階段性總結，雖然責任較重，但成果也相當紮實完整。"
+    },
+    "reversed": {
+      "keywords": [
+        "負擔過重",
+        "需要放手",
+        "壓力釋放"
+      ],
+      "meaning": "在行動、熱情與創造力上背負了太多不屬於自己的責任，學會適度分擔與卸下重擔。"
+    }
+  },
+  {
+    "id": 32,
+    "nameZh": "權杖侍者",
+    "nameEn": "Page of Wands",
+    "image": "images/32.png",
+    "upright": {
+      "keywords": [
+        "好奇學習",
+        "新消息",
+        "探索嘗試"
+      ],
+      "meaning": "在行動、熱情與創造力方面迎來新的學習機會或好消息，保持謙虛與好奇心去嘗試。"
+    },
+    "reversed": {
+      "keywords": [
+        "缺乏經驗",
+        "三分鐘熱度",
+        "消息延遲"
+      ],
+      "meaning": "面對行動、熱情與創造力的新事物還需要多點耐心學習，避免因為不熟悉而半途而廢。"
+    }
+  },
+  {
+    "id": 33,
+    "nameZh": "權杖騎士",
+    "nameEn": "Knight of Wands",
+    "image": "images/33.png",
+    "upright": {
+      "keywords": [
+        "積極行動",
+        "全力衝刺",
+        "熱情推進"
+      ],
+      "meaning": "展現高度行動力去追求行動、熱情與創造力的目標，果斷出擊能為局勢帶來明顯突破。"
+    },
+    "reversed": {
+      "keywords": [
+        "衝動魯莽",
+        "缺乏耐性",
+        "半途而廢"
+      ],
+      "meaning": "在行動、熱情與創造力上行動過快而忽略規劃，建議三思而後行以確保方向正確。"
+    }
+  },
+  {
+    "id": 34,
+    "nameZh": "權杖皇后",
+    "nameEn": "Queen of Wands",
+    "image": "images/34.png",
+    "upright": {
+      "keywords": [
+        "成熟掌握",
+        "溫和引導",
+        "內在豐盛"
+      ],
+      "meaning": "你能以成熟、從容且富有同理心的態度駕馭行動、熱情與創造力，展現穩健的魅力與智慧。"
+    },
+    "reversed": {
+      "keywords": [
+        "情緒起伏",
+        "過度付出",
+        "缺乏安全感"
+      ],
+      "meaning": "在行動、熱情與創造力上容易受情緒影響或過度操心，先把重心拉回照顧自己。"
+    }
+  },
+  {
+    "id": 35,
+    "nameZh": "權杖國王",
+    "nameEn": "King of Wands",
+    "image": "images/35.png",
+    "upright": {
+      "keywords": [
+        "專業權威",
+        "理性統籌",
+        "穩健掌控"
+      ],
+      "meaning": "具備成熟的領導力與全局視野，能夠理性且有效地主導行動、熱情與創造力的整體發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度強勢",
+        "固執控制",
+        "壓力緊繃"
+      ],
+      "meaning": "在行動、熱情與創造力上容易顯得過於嚴格或缺乏彈性，試著多傾聽不同聲音。"
+    }
+  },
+  {
+    "id": 36,
+    "nameZh": "聖杯王牌",
+    "nameEn": "Ace of Cups",
+    "image": "images/36.png",
+    "upright": {
+      "keywords": [
+        "新契機",
+        "潛力啟動",
+        "純粹能量"
+      ],
+      "meaning": "在情感、關係與內在感受領域出現全新的開端與機會，把握這股初始能量積極投入。"
+    },
+    "reversed": {
+      "keywords": [
+        "錯失良機",
+        "能量受阻",
+        "準備不足"
+      ],
+      "meaning": "在情感、關係與內在感受方面的啟動較為緩慢，建議先打好基礎再行動。"
+    }
+  },
+  {
+    "id": 37,
+    "nameZh": "聖杯二",
+    "nameEn": "Two of Cups",
+    "image": "images/37.png",
+    "upright": {
+      "keywords": [
+        "選擇規劃",
+        "平衡協調",
+        "初步合作"
+      ],
+      "meaning": "需要在情感、關係與內在感受上做出規劃與權衡，保持開放態度能找到最佳平衡點。"
+    },
+    "reversed": {
+      "keywords": [
+        "猶豫不決",
+        "溝通失衡",
+        "計畫延宕"
+      ],
+      "meaning": "在情感、關係與內在感受上容易陷入兩難或缺乏共識，先釐清核心優先順序。"
+    }
+  },
+  {
+    "id": 38,
+    "nameZh": "聖杯三",
+    "nameEn": "Three of Cups",
+    "image": "images/38.png",
+    "upright": {
+      "keywords": [
+        "初步成果",
+        "團隊協作",
+        "拓展視野"
+      ],
+      "meaning": "情感、關係與內在感受方面的努力開始看見初步進展，適合透過合作擴大發展空間。"
+    },
+    "reversed": {
+      "keywords": [
+        "進度落後",
+        "協作分歧",
+        "預期落差"
+      ],
+      "meaning": "情感、關係與內在感受的推進遇到小幅阻礙，需重新調整與他人的分工溝通。"
+    }
+  },
+  {
+    "id": 39,
+    "nameZh": "聖杯四",
+    "nameEn": "Four of Cups",
+    "image": "images/39.png",
+    "upright": {
+      "keywords": [
+        "穩定基礎",
+        "階段慶祝",
+        "安全感"
+      ],
+      "meaning": "情感、關係與內在感受進入相對穩固和諧的階段，適合享受當下成果並鞏固現有基礎。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度安逸",
+        "抗拒變動",
+        "內在不安"
+      ],
+      "meaning": "過於追求情感、關係與內在感受的穩定可能限制了成長，適時踏出舒適圈會更好。"
+    }
+  },
+  {
+    "id": 40,
+    "nameZh": "聖杯五",
+    "nameEn": "Five of Cups",
+    "image": "images/40.png",
+    "upright": {
+      "keywords": [
+        "競爭衝突",
+        "考驗磨合",
+        "突破瓶頸"
+      ],
+      "meaning": "情感、關係與內在感受方面面臨意見分歧或競爭壓力，把挑戰視為檢視實力的成長契機。"
+    },
+    "reversed": {
+      "keywords": [
+        "化解衝突",
+        "逃避問題",
+        "內耗疲憊"
+      ],
+      "meaning": "試著從無謂的爭執中抽身，避免在情感、關係與內在感受上消耗過多不必要的精力。"
+    }
+  },
+  {
+    "id": 41,
+    "nameZh": "聖杯六",
+    "nameEn": "Six of Cups",
+    "image": "images/41.png",
+    "upright": {
+      "keywords": [
+        "獲得肯定",
+        "順利推進",
+        "和諧互助"
+      ],
+      "meaning": "你在情感、關係與內在感受上的付出獲得周遭認可與支持，整體局勢朝正向順利發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "信心動搖",
+        "延遲回報",
+        "過度在意評價"
+      ],
+      "meaning": "短期內在情感、關係與內在感受上可能還沒看到預期掌聲，專注於自身累積更重要。"
+    }
+  },
+  {
+    "id": 42,
+    "nameZh": "聖杯七",
+    "nameEn": "Seven of Cups",
+    "image": "images/42.png",
+    "upright": {
+      "keywords": [
+        "堅守立場",
+        "評估策略",
+        "持續投入"
+      ],
+      "meaning": "面對情感、關係與內在感受的考驗需要保持耐心與信念，穩住陣腳就能守住既有成果。"
+    },
+    "reversed": {
+      "keywords": [
+        "感到疲乏",
+        "方向動搖",
+        "缺乏堅持"
+      ],
+      "meaning": "在情感、關係與內在感受上容易產生想放棄或分心的念頭，重新聚焦核心目標即可。"
+    }
+  },
+  {
+    "id": 43,
+    "nameZh": "聖杯八",
+    "nameEn": "Eight of Cups",
+    "image": "images/43.png",
+    "upright": {
+      "keywords": [
+        "快速進展",
+        "專注執行",
+        "行動加速"
+      ],
+      "meaning": "情感、關係與內在感受的發展進入高效率推進期，把握節奏全力以赴能迅速看見成效。"
+    },
+    "reversed": {
+      "keywords": [
+        "急躁出錯",
+        "停滯延誤",
+        "步調混亂"
+      ],
+      "meaning": "情感、關係與內在感受的節奏容易被打亂，放慢速度檢查細節能避免不必要的失誤。"
+    }
+  },
+  {
+    "id": 44,
+    "nameZh": "聖杯九",
+    "nameEn": "Nine of Cups",
+    "image": "images/44.png",
+    "upright": {
+      "keywords": [
+        "接近完成",
+        "累積實力",
+        "謹慎防備"
+      ],
+      "meaning": "在情感、關係與內在感受上已經累積了深厚基礎與經驗，保持最後的謹慎就能迎來收穫。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度防備",
+        "壓力過大",
+        "力不從心"
+      ],
+      "meaning": "對情感、關係與內在感受抱持過多擔憂反而造成緊繃，適度放鬆與信任過程會更順利。"
+    }
+  },
+  {
+    "id": 45,
+    "nameZh": "聖杯十",
+    "nameEn": "Ten of Cups",
+    "image": "images/45.png",
+    "upright": {
+      "keywords": [
+        "階段圓滿",
+        "承擔責任",
+        "成果總結"
+      ],
+      "meaning": "情感、關係與內在感受迎來重要的階段性總結，雖然責任較重，但成果也相當紮實完整。"
+    },
+    "reversed": {
+      "keywords": [
+        "負擔過重",
+        "需要放手",
+        "壓力釋放"
+      ],
+      "meaning": "在情感、關係與內在感受上背負了太多不屬於自己的責任，學會適度分擔與卸下重擔。"
+    }
+  },
+  {
+    "id": 46,
+    "nameZh": "聖杯侍者",
+    "nameEn": "Page of Cups",
+    "image": "images/46.png",
+    "upright": {
+      "keywords": [
+        "好奇學習",
+        "新消息",
+        "探索嘗試"
+      ],
+      "meaning": "在情感、關係與內在感受方面迎來新的學習機會或好消息，保持謙虛與好奇心去嘗試。"
+    },
+    "reversed": {
+      "keywords": [
+        "缺乏經驗",
+        "三分鐘熱度",
+        "消息延遲"
+      ],
+      "meaning": "面對情感、關係與內在感受的新事物還需要多點耐心學習，避免因為不熟悉而半途而廢。"
+    }
+  },
+  {
+    "id": 47,
+    "nameZh": "聖杯騎士",
+    "nameEn": "Knight of Cups",
+    "image": "images/47.png",
+    "upright": {
+      "keywords": [
+        "積極行動",
+        "全力衝刺",
+        "熱情推進"
+      ],
+      "meaning": "展現高度行動力去追求情感、關係與內在感受的目標，果斷出擊能為局勢帶來明顯突破。"
+    },
+    "reversed": {
+      "keywords": [
+        "衝動魯莽",
+        "缺乏耐性",
+        "半途而廢"
+      ],
+      "meaning": "在情感、關係與內在感受上行動過快而忽略規劃，建議三思而後行以確保方向正確。"
+    }
+  },
+  {
+    "id": 48,
+    "nameZh": "聖杯皇后",
+    "nameEn": "Queen of Cups",
+    "image": "images/48.png",
+    "upright": {
+      "keywords": [
+        "成熟掌握",
+        "溫和引導",
+        "內在豐盛"
+      ],
+      "meaning": "你能以成熟、從容且富有同理心的態度駕馭情感、關係與內在感受，展現穩健的魅力與智慧。"
+    },
+    "reversed": {
+      "keywords": [
+        "情緒起伏",
+        "過度付出",
+        "缺乏安全感"
+      ],
+      "meaning": "在情感、關係與內在感受上容易受情緒影響或過度操心，先把重心拉回照顧自己。"
+    }
+  },
+  {
+    "id": 49,
+    "nameZh": "聖杯國王",
+    "nameEn": "King of Cups",
+    "image": "images/49.png",
+    "upright": {
+      "keywords": [
+        "專業權威",
+        "理性統籌",
+        "穩健掌控"
+      ],
+      "meaning": "具備成熟的領導力與全局視野，能夠理性且有效地主導情感、關係與內在感受的整體發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度強勢",
+        "固執控制",
+        "壓力緊繃"
+      ],
+      "meaning": "在情感、關係與內在感受上容易顯得過於嚴格或缺乏彈性，試著多傾聽不同聲音。"
+    }
+  },
+  {
+    "id": 50,
+    "nameZh": "寶劍王牌",
+    "nameEn": "Ace of Swords",
+    "image": "images/50.png",
+    "upright": {
+      "keywords": [
+        "新契機",
+        "潛力啟動",
+        "純粹能量"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇領域出現全新的開端與機會，把握這股初始能量積極投入。"
+    },
+    "reversed": {
+      "keywords": [
+        "錯失良機",
+        "能量受阻",
+        "準備不足"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇方面的啟動較為緩慢，建議先打好基礎再行動。"
+    }
+  },
+  {
+    "id": 51,
+    "nameZh": "寶劍二",
+    "nameEn": "Two of Swords",
+    "image": "images/51.png",
+    "upright": {
+      "keywords": [
+        "選擇規劃",
+        "平衡協調",
+        "初步合作"
+      ],
+      "meaning": "需要在思維、溝通與挑戰抉擇上做出規劃與權衡，保持開放態度能找到最佳平衡點。"
+    },
+    "reversed": {
+      "keywords": [
+        "猶豫不決",
+        "溝通失衡",
+        "計畫延宕"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上容易陷入兩難或缺乏共識，先釐清核心優先順序。"
+    }
+  },
+  {
+    "id": 52,
+    "nameZh": "寶劍三",
+    "nameEn": "Three of Swords",
+    "image": "images/52.png",
+    "upright": {
+      "keywords": [
+        "初步成果",
+        "團隊協作",
+        "拓展視野"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇方面的努力開始看見初步進展，適合透過合作擴大發展空間。"
+    },
+    "reversed": {
+      "keywords": [
+        "進度落後",
+        "協作分歧",
+        "預期落差"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇的推進遇到小幅阻礙，需重新調整與他人的分工溝通。"
+    }
+  },
+  {
+    "id": 53,
+    "nameZh": "寶劍四",
+    "nameEn": "Four of Swords",
+    "image": "images/53.png",
+    "upright": {
+      "keywords": [
+        "穩定基礎",
+        "階段慶祝",
+        "安全感"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇進入相對穩固和諧的階段，適合享受當下成果並鞏固現有基礎。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度安逸",
+        "抗拒變動",
+        "內在不安"
+      ],
+      "meaning": "過於追求思維、溝通與挑戰抉擇的穩定可能限制了成長，適時踏出舒適圈會更好。"
+    }
+  },
+  {
+    "id": 54,
+    "nameZh": "寶劍五",
+    "nameEn": "Five of Swords",
+    "image": "images/54.png",
+    "upright": {
+      "keywords": [
+        "競爭衝突",
+        "考驗磨合",
+        "突破瓶頸"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇方面面臨意見分歧或競爭壓力，把挑戰視為檢視實力的成長契機。"
+    },
+    "reversed": {
+      "keywords": [
+        "化解衝突",
+        "逃避問題",
+        "內耗疲憊"
+      ],
+      "meaning": "試著從無謂的爭執中抽身，避免在思維、溝通與挑戰抉擇上消耗過多不必要的精力。"
+    }
+  },
+  {
+    "id": 55,
+    "nameZh": "寶劍六",
+    "nameEn": "Six of Swords",
+    "image": "images/55.png",
+    "upright": {
+      "keywords": [
+        "獲得肯定",
+        "順利推進",
+        "和諧互助"
+      ],
+      "meaning": "你在思維、溝通與挑戰抉擇上的付出獲得周遭認可與支持，整體局勢朝正向順利發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "信心動搖",
+        "延遲回報",
+        "過度在意評價"
+      ],
+      "meaning": "短期內在思維、溝通與挑戰抉擇上可能還沒看到預期掌聲，專注於自身累積更重要。"
+    }
+  },
+  {
+    "id": 56,
+    "nameZh": "寶劍七",
+    "nameEn": "Seven of Swords",
+    "image": "images/56.png",
+    "upright": {
+      "keywords": [
+        "堅守立場",
+        "評估策略",
+        "持續投入"
+      ],
+      "meaning": "面對思維、溝通與挑戰抉擇的考驗需要保持耐心與信念，穩住陣腳就能守住既有成果。"
+    },
+    "reversed": {
+      "keywords": [
+        "感到疲乏",
+        "方向動搖",
+        "缺乏堅持"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上容易產生想放棄或分心的念頭，重新聚焦核心目標即可。"
+    }
+  },
+  {
+    "id": 57,
+    "nameZh": "寶劍八",
+    "nameEn": "Eight of Swords",
+    "image": "images/57.png",
+    "upright": {
+      "keywords": [
+        "快速進展",
+        "專注執行",
+        "行動加速"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇的發展進入高效率推進期，把握節奏全力以赴能迅速看見成效。"
+    },
+    "reversed": {
+      "keywords": [
+        "急躁出錯",
+        "停滯延誤",
+        "步調混亂"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇的節奏容易被打亂，放慢速度檢查細節能避免不必要的失誤。"
+    }
+  },
+  {
+    "id": 58,
+    "nameZh": "寶劍九",
+    "nameEn": "Nine of Swords",
+    "image": "images/58.png",
+    "upright": {
+      "keywords": [
+        "接近完成",
+        "累積實力",
+        "謹慎防備"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上已經累積了深厚基礎與經驗，保持最後的謹慎就能迎來收穫。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度防備",
+        "壓力過大",
+        "力不從心"
+      ],
+      "meaning": "對思維、溝通與挑戰抉擇抱持過多擔憂反而造成緊繃，適度放鬆與信任過程會更順利。"
+    }
+  },
+  {
+    "id": 59,
+    "nameZh": "寶劍十",
+    "nameEn": "Ten of Swords",
+    "image": "images/59.png",
+    "upright": {
+      "keywords": [
+        "階段圓滿",
+        "承擔責任",
+        "成果總結"
+      ],
+      "meaning": "思維、溝通與挑戰抉擇迎來重要的階段性總結，雖然責任較重，但成果也相當紮實完整。"
+    },
+    "reversed": {
+      "keywords": [
+        "負擔過重",
+        "需要放手",
+        "壓力釋放"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上背負了太多不屬於自己的責任，學會適度分擔與卸下重擔。"
+    }
+  },
+  {
+    "id": 60,
+    "nameZh": "寶劍侍者",
+    "nameEn": "Page of Swords",
+    "image": "images/60.png",
+    "upright": {
+      "keywords": [
+        "好奇學習",
+        "新消息",
+        "探索嘗試"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇方面迎來新的學習機會或好消息，保持謙虛與好奇心去嘗試。"
+    },
+    "reversed": {
+      "keywords": [
+        "缺乏經驗",
+        "三分鐘熱度",
+        "消息延遲"
+      ],
+      "meaning": "面對思維、溝通與挑戰抉擇的新事物還需要多點耐心學習，避免因為不熟悉而半途而廢。"
+    }
+  },
+  {
+    "id": 61,
+    "nameZh": "寶劍騎士",
+    "nameEn": "Knight of Swords",
+    "image": "images/61.png",
+    "upright": {
+      "keywords": [
+        "積極行動",
+        "全力衝刺",
+        "熱情推進"
+      ],
+      "meaning": "展現高度行動力去追求思維、溝通與挑戰抉擇的目標，果斷出擊能為局勢帶來明顯突破。"
+    },
+    "reversed": {
+      "keywords": [
+        "衝動魯莽",
+        "缺乏耐性",
+        "半途而廢"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上行動過快而忽略規劃，建議三思而後行以確保方向正確。"
+    }
+  },
+  {
+    "id": 62,
+    "nameZh": "寶劍皇后",
+    "nameEn": "Queen of Swords",
+    "image": "images/62.png",
+    "upright": {
+      "keywords": [
+        "成熟掌握",
+        "溫和引導",
+        "內在豐盛"
+      ],
+      "meaning": "你能以成熟、從容且富有同理心的態度駕馭思維、溝通與挑戰抉擇，展現穩健的魅力與智慧。"
+    },
+    "reversed": {
+      "keywords": [
+        "情緒起伏",
+        "過度付出",
+        "缺乏安全感"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上容易受情緒影響或過度操心，先把重心拉回照顧自己。"
+    }
+  },
+  {
+    "id": 63,
+    "nameZh": "寶劍國王",
+    "nameEn": "King of Swords",
+    "image": "images/63.png",
+    "upright": {
+      "keywords": [
+        "專業權威",
+        "理性統籌",
+        "穩健掌控"
+      ],
+      "meaning": "具備成熟的領導力與全局視野，能夠理性且有效地主導思維、溝通與挑戰抉擇的整體發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度強勢",
+        "固執控制",
+        "壓力緊繃"
+      ],
+      "meaning": "在思維、溝通與挑戰抉擇上容易顯得過於嚴格或缺乏彈性，試著多傾聽不同聲音。"
+    }
+  },
+  {
+    "id": 64,
+    "nameZh": "錢幣王牌",
+    "nameEn": "Ace of Pentacles",
+    "image": "images/64.png",
+    "upright": {
+      "keywords": [
+        "新契機",
+        "潛力啟動",
+        "純粹能量"
+      ],
+      "meaning": "在務實、財務與現實成果領域出現全新的開端與機會，把握這股初始能量積極投入。"
+    },
+    "reversed": {
+      "keywords": [
+        "錯失良機",
+        "能量受阻",
+        "準備不足"
+      ],
+      "meaning": "在務實、財務與現實成果方面的啟動較為緩慢，建議先打好基礎再行動。"
+    }
+  },
+  {
+    "id": 65,
+    "nameZh": "錢幣二",
+    "nameEn": "Two of Pentacles",
+    "image": "images/65.png",
+    "upright": {
+      "keywords": [
+        "選擇規劃",
+        "平衡協調",
+        "初步合作"
+      ],
+      "meaning": "需要在務實、財務與現實成果上做出規劃與權衡，保持開放態度能找到最佳平衡點。"
+    },
+    "reversed": {
+      "keywords": [
+        "猶豫不決",
+        "溝通失衡",
+        "計畫延宕"
+      ],
+      "meaning": "在務實、財務與現實成果上容易陷入兩難或缺乏共識，先釐清核心優先順序。"
+    }
+  },
+  {
+    "id": 66,
+    "nameZh": "錢幣三",
+    "nameEn": "Three of Pentacles",
+    "image": "images/66.png",
+    "upright": {
+      "keywords": [
+        "初步成果",
+        "團隊協作",
+        "拓展視野"
+      ],
+      "meaning": "務實、財務與現實成果方面的努力開始看見初步進展，適合透過合作擴大發展空間。"
+    },
+    "reversed": {
+      "keywords": [
+        "進度落後",
+        "協作分歧",
+        "預期落差"
+      ],
+      "meaning": "務實、財務與現實成果的推進遇到小幅阻礙，需重新調整與他人的分工溝通。"
+    }
+  },
+  {
+    "id": 67,
+    "nameZh": "錢幣四",
+    "nameEn": "Four of Pentacles",
+    "image": "images/67.png",
+    "upright": {
+      "keywords": [
+        "穩定基礎",
+        "階段慶祝",
+        "安全感"
+      ],
+      "meaning": "務實、財務與現實成果進入相對穩固和諧的階段，適合享受當下成果並鞏固現有基礎。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度安逸",
+        "抗拒變動",
+        "內在不安"
+      ],
+      "meaning": "過於追求務實、財務與現實成果的穩定可能限制了成長，適時踏出舒適圈會更好。"
+    }
+  },
+  {
+    "id": 68,
+    "nameZh": "錢幣五",
+    "nameEn": "Five of Pentacles",
+    "image": "images/68.png",
+    "upright": {
+      "keywords": [
+        "競爭衝突",
+        "考驗磨合",
+        "突破瓶頸"
+      ],
+      "meaning": "務實、財務與現實成果方面面臨意見分歧或競爭壓力，把挑戰視為檢視實力的成長契機。"
+    },
+    "reversed": {
+      "keywords": [
+        "化解衝突",
+        "逃避問題",
+        "內耗疲憊"
+      ],
+      "meaning": "試著從無謂的爭執中抽身，避免在務實、財務與現實成果上消耗過多不必要的精力。"
+    }
+  },
+  {
+    "id": 69,
+    "nameZh": "錢幣六",
+    "nameEn": "Six of Pentacles",
+    "image": "images/69.png",
+    "upright": {
+      "keywords": [
+        "獲得肯定",
+        "順利推進",
+        "和諧互助"
+      ],
+      "meaning": "你在務實、財務與現實成果上的付出獲得周遭認可與支持，整體局勢朝正向順利發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "信心動搖",
+        "延遲回報",
+        "過度在意評價"
+      ],
+      "meaning": "短期內在務實、財務與現實成果上可能還沒看到預期掌聲，專注於自身累積更重要。"
+    }
+  },
+  {
+    "id": 70,
+    "nameZh": "錢幣七",
+    "nameEn": "Seven of Pentacles",
+    "image": "images/70.png",
+    "upright": {
+      "keywords": [
+        "堅守立場",
+        "評估策略",
+        "持續投入"
+      ],
+      "meaning": "面對務實、財務與現實成果的考驗需要保持耐心與信念，穩住陣腳就能守住既有成果。"
+    },
+    "reversed": {
+      "keywords": [
+        "感到疲乏",
+        "方向動搖",
+        "缺乏堅持"
+      ],
+      "meaning": "在務實、財務與現實成果上容易產生想放棄或分心的念頭，重新聚焦核心目標即可。"
+    }
+  },
+  {
+    "id": 71,
+    "nameZh": "錢幣八",
+    "nameEn": "Eight of Pentacles",
+    "image": "images/71.png",
+    "upright": {
+      "keywords": [
+        "快速進展",
+        "專注執行",
+        "行動加速"
+      ],
+      "meaning": "務實、財務與現實成果的發展進入高效率推進期，把握節奏全力以赴能迅速看見成效。"
+    },
+    "reversed": {
+      "keywords": [
+        "急躁出錯",
+        "停滯延誤",
+        "步調混亂"
+      ],
+      "meaning": "務實、財務與現實成果的節奏容易被打亂，放慢速度檢查細節能避免不必要的失誤。"
+    }
+  },
+  {
+    "id": 72,
+    "nameZh": "錢幣九",
+    "nameEn": "Nine of Pentacles",
+    "image": "images/72.png",
+    "upright": {
+      "keywords": [
+        "接近完成",
+        "累積實力",
+        "謹慎防備"
+      ],
+      "meaning": "在務實、財務與現實成果上已經累積了深厚基礎與經驗，保持最後的謹慎就能迎來收穫。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度防備",
+        "壓力過大",
+        "力不從心"
+      ],
+      "meaning": "對務實、財務與現實成果抱持過多擔憂反而造成緊繃，適度放鬆與信任過程會更順利。"
+    }
+  },
+  {
+    "id": 73,
+    "nameZh": "錢幣十",
+    "nameEn": "Ten of Pentacles",
+    "image": "images/73.png",
+    "upright": {
+      "keywords": [
+        "階段圓滿",
+        "承擔責任",
+        "成果總結"
+      ],
+      "meaning": "務實、財務與現實成果迎來重要的階段性總結，雖然責任較重，但成果也相當紮實完整。"
+    },
+    "reversed": {
+      "keywords": [
+        "負擔過重",
+        "需要放手",
+        "壓力釋放"
+      ],
+      "meaning": "在務實、財務與現實成果上背負了太多不屬於自己的責任，學會適度分擔與卸下重擔。"
+    }
+  },
+  {
+    "id": 74,
+    "nameZh": "錢幣侍者",
+    "nameEn": "Page of Pentacles",
+    "image": "images/74.png",
+    "upright": {
+      "keywords": [
+        "好奇學習",
+        "新消息",
+        "探索嘗試"
+      ],
+      "meaning": "在務實、財務與現實成果方面迎來新的學習機會或好消息，保持謙虛與好奇心去嘗試。"
+    },
+    "reversed": {
+      "keywords": [
+        "缺乏經驗",
+        "三分鐘熱度",
+        "消息延遲"
+      ],
+      "meaning": "面對務實、財務與現實成果的新事物還需要多點耐心學習，避免因為不熟悉而半途而廢。"
+    }
+  },
+  {
+    "id": 75,
+    "nameZh": "錢幣騎士",
+    "nameEn": "Knight of Pentacles",
+    "image": "images/75.png",
+    "upright": {
+      "keywords": [
+        "積極行動",
+        "全力衝刺",
+        "熱情推進"
+      ],
+      "meaning": "展現高度行動力去追求務實、財務與現實成果的目標，果斷出擊能為局勢帶來明顯突破。"
+    },
+    "reversed": {
+      "keywords": [
+        "衝動魯莽",
+        "缺乏耐性",
+        "半途而廢"
+      ],
+      "meaning": "在務實、財務與現實成果上行動過快而忽略規劃，建議三思而後行以確保方向正確。"
+    }
+  },
+  {
+    "id": 76,
+    "nameZh": "錢幣皇后",
+    "nameEn": "Queen of Pentacles",
+    "image": "images/76.png",
+    "upright": {
+      "keywords": [
+        "成熟掌握",
+        "溫和引導",
+        "內在豐盛"
+      ],
+      "meaning": "你能以成熟、從容且富有同理心的態度駕馭務實、財務與現實成果，展現穩健的魅力與智慧。"
+    },
+    "reversed": {
+      "keywords": [
+        "情緒起伏",
+        "過度付出",
+        "缺乏安全感"
+      ],
+      "meaning": "在務實、財務與現實成果上容易受情緒影響或過度操心，先把重心拉回照顧自己。"
+    }
+  },
+  {
+    "id": 77,
+    "nameZh": "錢幣國王",
+    "nameEn": "King of Pentacles",
+    "image": "images/77.png",
+    "upright": {
+      "keywords": [
+        "專業權威",
+        "理性統籌",
+        "穩健掌控"
+      ],
+      "meaning": "具備成熟的領導力與全局視野，能夠理性且有效地主導務實、財務與現實成果的整體發展。"
+    },
+    "reversed": {
+      "keywords": [
+        "過度強勢",
+        "固執控制",
+        "壓力緊繃"
+      ],
+      "meaning": "在務實、財務與現實成果上容易顯得過於嚴格或缺乏彈性，試著多傾聽不同聲音。"
+    }
+  }
+]
