@@ -416,14 +416,24 @@
       }
     }
   
+    const flipTimers = new Set();
+
     function flipAllCards() {
+      if (flipTimers.size > 0) return;
+
       const unflipped = document.querySelectorAll("#result-cards .card:not(.is-flipped)");
       unflipped.forEach((card, idx) => {
-        setTimeout(() => flipSingleCard(card), idx * 260);
+        const timer = setTimeout(() => {
+          flipTimers.delete(timer);
+          flipSingleCard(card);
+        }, idx * 260);
+        flipTimers.add(timer);
       });
     }
   
     function resetResultCards() {
+      flipTimers.forEach((timer) => clearTimeout(timer));
+      flipTimers.clear();
       document.querySelectorAll("#result-cards .card").forEach((card) => {
         card.classList.remove("is-flipped", "is-reversed");
       });

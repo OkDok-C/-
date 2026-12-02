@@ -1111,3 +1111,62 @@
   .skip-btn:hover {
     opacity: 1;
   }
+
+/* Three-card interpretation */
+#reading-summary {
+  padding: 16px 20px;
+  border-inline-start: 2px solid #c9a75b;
+  background: rgba(214, 184, 113, .06);
+  border-radius: 0 10px 10px 0;
+}
+
+.reading-spread,
+.reading-actions {
+  display: grid;
+  gap: 14px;
+}
+
+.reading-spread { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.reading-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 16px; }
+
+.reading-card,
+.reading-action {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid rgba(211, 181, 117, .27);
+  border-radius: 12px;
+  background: linear-gradient(155deg, rgba(69, 52, 102, .34), rgba(14, 14, 30, .6));
+  overflow-wrap: anywhere;
+}
+
+.reading-card-meta,
+.reading-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.reading-card-meta { justify-content: space-between; }
+.reading-phase { color: #ead19a; font-size: .83rem; letter-spacing: .08em; }
+.reading-card-name,
+.reading-action h5 { color: #f3e3bf; font-size: 1.06rem; margin: 9px 0; }
+.reading-keywords { margin-bottom: 10px; }
+
+.reading-orientation,
+.reading-keyword {
+  color: #eee0bd;
+  background: rgba(208, 173, 99, .12);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: .78rem;
+}
+
+.reading-orientation.is-reversed { color: #e3d3ff; background: rgba(163, 126, 228, .22); }
+.reading-reflection { border-top: 1px solid rgba(211, 181, 117, .2); margin-top: 12px; padding-top: 10px; }
+.reading-reflection summary { color: #dfc5f7; cursor: pointer; font-size: .88rem; }
+.reading-reflection p { margin-top: 8px; }
+
+@media (max-width: 760px) {
+  .reading-spread, .reading-actions { grid-template-columns: 1fr; }
+}

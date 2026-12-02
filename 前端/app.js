@@ -1,19 +1,23 @@
 /**
- * app.js — 動態讀取 78 張 tarotData.json 之流程控制
- * 流程：問題輸入 → 3 秒靜心儀式 → 真洗牌與正逆位 → 真三疊切牌 → 78 張自選 3 張 → 動態填入畫面三
+ * app.js — 動態讀取 78 張塔羅牌並控制占卜流程
+ * 流程：輸入問題 → 靜心 → 洗牌 → 切牌 → 選三張牌 → 翻牌與解讀
  */
 
 document.addEventListener("DOMContentLoaded", async () => {
   const sectionInput = document.getElementById("section-input");
   const sectionDraw = document.getElementById("section-draw");
   const sectionResult = document.getElementById("section-result");
+  const readingLoading = document.getElementById("ai-loading");
+  const interpretationContent = document.getElementById("interpretation-content");
 
   const btnStart = document.getElementById("btn-start");
   const btnShuffle = document.getElementById("btn-shuffle");
   const deckStack = document.getElementById("deck-stack");
   const cutPiles = document.getElementById("cut-piles");
   const btnResetDeck = document.getElementById("btn-reset-deck");
+  const btnFlipAll = document.getElementById("btn-flip-all");
   const btnReveal = document.getElementById("btn-reveal");
+  const btnCopyResult = document.getElementById("btn-copy-result");
   const btnRestart = document.getElementById("btn-restart");
   const btnHome = document.getElementById("btn-home");
 
@@ -24,15 +28,18 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const spreadTrack = document.getElementById("spread-track");
   const selectedCountEl = document.getElementById("selected-count");
+  const summaryEl = document.getElementById("reading-summary");
+  const adviceEl = document.getElementById("reading-advice");
   const slotLabels = ["過去", "現在", "未來"];
 
-  let allCards = [];        // 原始 78 張牌庫
-  let currentDeck = [];     // 洗牌＋切牌後的 78 張牌陣列（含正逆位）
-  let selectedIndices = []; // 使用者點選的 3 個牌位編號（0 ~ 77）
+  let allCards = [];
+  let currentDeck = [];
+  let selectedIndices = [];
+  let deckSpreadReady = false;
+  let pendingCards = null;
+  let activeReading = null;
+  let readingCategory = "general";
 
-  // =========================================================
-  // 1. 載入 78 張 tarotData.json
-  // =========================================================
   try {
     const res = await fetch("tarotData.json");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -45,7 +52,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     return;
   }
 
-  // Fisher-Yates 洗牌演算法 + 隨機分配正逆位（50% 機率逆位）
+  // 用 Fisher–Yates 洗牌，每張牌獨立判定正逆位。
   function shuffleDeck(sourceCards) {
     const deck = sourceCards.map((card) => ({
       ...card,
@@ -59,7 +66,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     return deck;
   }
 
-  // 三疊切牌：將牌組平均分成左/中/右三疊，依使用者點選順序重新疊合
+  // 將牌組分成三疊，把使用者選到的那疊放在最前面。
   function cutDeckByPile(pileIndex) {
     const size = Math.floor(currentDeck.length / 3);
     const p0 = currentDeck.slice(0, size);
@@ -71,16 +78,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     else currentDeck = [...p2, ...p1, ...p0];
   }
 
-  // 切換三大畫面
   function showSection(target) {
-    [sectionInput, sectionDraw, sectionResult].forEach((sec) =>
-      sec.classList.add("hidden")
-    );
+    [sectionInput, sectionDraw, sectionResult].forEach((section) => {
+      section.classList.add("hidden");
+    });
     target.classList.remove("hidden");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  // 更新 78 張牌選中狀態與進度槽位
   function updateSelectionUI() {
     selectedCountEl.textContent = String(selectedIndices.length);
     btnReveal.disabled = selectedIndices.length !== 3;
@@ -110,12 +115,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 
-  // =========================================================
-  // 2. 動態將使用者抽到的 3 張牌填入畫面三
-  // =========================================================
   function renderDrawnCards(drawnCards) {
-    const summaryEl = document.getElementById("reading-summary");
-    const adviceEl = document.getElementById("reading-advice");
     const detailLines = [];
 
     drawnCards.forEach((card, i) => {
@@ -128,6 +128,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       const info = card.isReversed ? card.reversed : card.upright;
 
       if (imgEl) {
+        imgEl.classList.remove("hidden");
+        imgEl.onerror = () => imgEl.classList.add("hidden");
         imgEl.src = card.image;
         imgEl.alt = `${card.nameZh} ${card.nameEn}`;
       }
@@ -156,21 +158,74 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
 
     if (summaryEl) {
-      summaryEl.textContent = `你抽出的時間流牌陣依序為「${drawnCards[0].nameZh}」、「${drawnCards[1].nameZh}」與「${drawnCards[2].nameZh}」，請點擊上方牌卡逐一翻開檢視牌面能量。`;
+      summaryEl.textContent = `你抽出的時間流牌陣依序為「${drawnCards[0].nameZh}」、「${drawnCards[1].nameZh}」與「${drawnCards[2].nameZh}」。`;
     }
     if (adviceEl) {
       adviceEl.textContent = detailLines.join("\n\n");
     }
   }
 
-  // =========================================================
-  // 3. 綁定完整流程事件
-  // =========================================================
+  function renderReadingAdvice(advice, cards) {
+    const sections = advice.trim().split(/\n\s*\n/);
+    const create = (tag, className, text) => {
+      const element = document.createElement(tag);
+      element.className = className;
+      if (text !== undefined) element.textContent = text;
+      return element;
+    };
 
-  // 按「開始洗牌與抽牌」→ 先播放 3 秒靜心默念儀式，再進入疊牌牌桌
+    const grid = create("div", "reading-spread");
+    const phases = ["過去根源", "現在狀態", "未來方向"];
+
+    cards.forEach((card, index) => {
+      const info = card.isReversed ? card.reversed : card.upright;
+      const panel = create("article", "reading-card");
+      const header = create("div", "reading-card-meta");
+      header.append(
+        create("span", "reading-phase", phases[index]),
+        create("span", `reading-orientation ${card.isReversed ? "is-reversed" : ""}`,
+          card.isReversed ? "逆位" : "正位")
+      );
+
+      const tags = create("div", "reading-keywords");
+      info.keywords.slice(0, 2).forEach((keyword) => {
+        tags.append(create("span", "reading-keyword", keyword));
+      });
+      panel.append(header, create("h5", "reading-card-name", card.nameZh), tags,
+        create("p", "reading-card-meaning", info.meaning));
+
+      const section = sections[index];
+      if (section?.startsWith("【") && section.split("\n")[0].includes(card.nameZh)) {
+        const reflection = section.split("\n").slice(1).filter((line) =>
+          !line.startsWith("關鍵字：") && line !== info.meaning
+        ).join("\n").trim();
+        sections[index] = "";
+        if (reflection) {
+          const details = create("details", "reading-reflection");
+          details.append(create("summary", "", "延伸解讀"), create("p", "", reflection));
+          panel.append(details);
+        }
+      }
+      grid.append(panel);
+    });
+
+    adviceEl.replaceChildren(grid);
+    const actions = create("div", "reading-actions");
+    sections.filter(Boolean).forEach((section) => {
+      const match = /^【([^】]+)】\s*([\s\S]*)$/.exec(section);
+      const panel = create("section", "reading-action");
+      if (match) panel.append(create("h5", "", match[1]));
+      panel.append(create("p", "", match ? match[2] : section));
+      actions.append(panel);
+    });
+    if (actions.childElementCount) adviceEl.append(actions);
+  }
+
+
   btnStart.addEventListener("click", () => {
     const q = questionInput.value.trim() || "我近期的運勢指引是什麼？";
     const activeCat = document.querySelector(".category-btn.is-active");
+    readingCategory = activeCat?.dataset.category ?? "general";
     const catText = activeCat
       ? activeCat.textContent.replace(/^[^\u4e00-\u9fa5]+/, "").trim()
       : "綜合運勢";
@@ -180,6 +235,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     resultCategory.textContent = catText;
 
     const enterDrawStage = () => {
+      deckSpreadReady = false;
       currentDeck = shuffleDeck(allCards);
       selectedIndices = [];
       updateSelectionUI();
@@ -197,14 +253,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   });
 
-  // 每次點擊洗牌都真正打亂 78 張陣列
   const handleShuffleData = () => {
     currentDeck = shuffleDeck(allCards);
   };
   if (btnShuffle) btnShuffle.addEventListener("click", handleShuffleData);
   if (deckStack) deckStack.addEventListener("click", handleShuffleData);
 
-  // 點擊左/中/右三疊之一時，真正切牌重組陣列
   if (cutPiles) {
     cutPiles.addEventListener("click", (e) => {
       const pile = e.target.closest(".cut-pile");
@@ -214,8 +268,16 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 
-  // 從 78 張攤開的牌中點選 3 張
+  document.addEventListener("tarot:deckSpreadReady", () => {
+    if (sectionDraw.classList.contains("hidden")) return;
+
+    deckSpreadReady = true;
+    updateSelectionUI();
+  });
+
   spreadTrack.addEventListener("click", (e) => {
+    if (!deckSpreadReady || sectionDraw.classList.contains("hidden")) return;
+
     if (window.TarotAnimations && window.TarotAnimations.isDraggingSpread()) return;
 
     const card = e.target.closest(".spread-card");
@@ -232,32 +294,116 @@ document.addEventListener("DOMContentLoaded", async () => {
     updateSelectionUI();
   });
 
-  // 重新洗牌
   btnResetDeck.addEventListener("click", () => {
+    deckSpreadReady = false;
     currentDeck = shuffleDeck(allCards);
     selectedIndices = [];
     updateSelectionUI();
+
     if (window.TarotAnimations) {
       window.TarotAnimations.initDeckRitual();
     }
   });
 
-  // 選滿 3 張 → 取出使用者真正抽中的 3 張牌並渲染到畫面三
+  document.addEventListener("tarot:cardFlipped", () => {
+    if (sectionResult.classList.contains("hidden")) return;
+
+    const flippedCount = sectionResult.querySelectorAll("#result-cards .card.is-flipped").length;
+    btnFlipAll.disabled = flippedCount >= slotLabels.length;
+  });
+
+  // animation.js 在三張牌全部翻開後發出這個事件。
+  document.addEventListener("tarot:allCardsFlipped", async () => {
+    if (sectionResult.classList.contains("hidden") || !pendingCards) return;
+
+    const reading = {
+      category: resultCategory.textContent,
+      question: resultQuestion.textContent,
+      cards: pendingCards,
+      summary: summaryEl.textContent,
+      advice: adviceEl.textContent,
+    };
+
+    pendingCards = null;
+    activeReading = reading;
+    readingLoading.classList.remove("hidden");
+
+    try {
+      const result = await window.TarotInterpreter.getReading({
+        question: reading.question,
+        category: readingCategory,
+        cards: reading.cards,
+      });
+      reading.summary = result.summary;
+      reading.advice = result.advice;
+    } catch (error) {
+      console.warn("無法產生進階解讀，改用基礎牌義。", error);
+    }
+
+    if (activeReading !== reading) return;
+
+    activeReading = null;
+    readingLoading.classList.add("hidden");
+    summaryEl.textContent = reading.summary;
+    renderReadingAdvice(reading.advice, reading.cards);
+    interpretationContent.classList.remove("hidden");
+    window.TarotHistory?.save(reading);
+    btnCopyResult.disabled = false;
+  });
+
+  document.addEventListener("tarot:historySelected", (event) => {
+    const record = event.detail;
+    pendingCards = null;
+    activeReading = null;
+    readingLoading.classList.add("hidden");
+
+    resultQuestion.textContent = record.question;
+    resultCategory.textContent = record.category;
+
+    window.TarotAnimations?.resetResultCards();
+    renderDrawnCards(record.cards);
+    summaryEl.textContent = record.summary;
+    renderReadingAdvice(record.advice, record.cards);
+
+    sectionResult.querySelectorAll("#result-cards .card").forEach((card) => {
+      card.classList.add("is-flipped");
+    });
+
+    btnFlipAll.disabled = true;
+    btnCopyResult.disabled = false;
+    interpretationContent.classList.remove("hidden");
+    showSection(sectionResult);
+  });
+
+  // 選滿三張後進入結果頁，解讀區等翻完牌再顯示。
   btnReveal.addEventListener("click", () => {
+    if (selectedIndices.length !== slotLabels.length) return;
+
     if (window.TarotAnimations) {
       window.TarotAnimations.resetResultCards();
     }
 
     const drawnCards = selectedIndices.map((idx) => currentDeck[Number(idx)]);
+    pendingCards = drawnCards;
+    activeReading = null;
+    readingLoading.classList.add("hidden");
+    window.TarotHistory?.clearCurrentReading();
+    btnFlipAll.disabled = false;
+    btnCopyResult.disabled = true;
     renderDrawnCards(drawnCards);
+    interpretationContent.classList.add("hidden");
     showSection(sectionResult);
   });
 
-  // 再占卜一次 / 回首頁
   const goHome = (e) => {
     e.preventDefault();
+    pendingCards = null;
+    activeReading = null;
+    readingLoading.classList.add("hidden");
+    window.TarotHistory?.clearCurrentReading();
     selectedIndices = [];
     updateSelectionUI();
+
     if (window.TarotAnimations) {
       window.TarotAnimations.resetResultCards();
     }
