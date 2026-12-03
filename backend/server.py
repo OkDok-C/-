@@ -80,5 +80,6 @@ def tarot_reading():
         return jsonify({"error": str(e)}), 500
 
 if __name__ == "__main__":
-    print("TAROWHY OpenAI 通訊伺服器已啟動：http://127.0.0.1:5000")
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    # 雲端平台會自動提供 PORT 環境變數，本機測試時預設使用 5000
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port)
