@@ -88,7 +88,7 @@
       throw new Error("時間流牌陣需要三張牌。");
     }
 
-    const API_URL = "http://127.0.0.1:5000/api/tarot-reading";
+    const API_URL = "[https://iuo6scc8e6.onrender.com/api/tarot-reading](https://iuo6scc8e6.onrender.com/api/tarot-reading)";
 
     try {
       const response = await fetch(API_URL, {
