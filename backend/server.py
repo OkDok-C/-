@@ -21,9 +21,10 @@ def tarot_reading():
     category = data.get("category", "綜合運勢")
     cards = data.get("cards", [])
 
-    cards_desc = "\n".join(
-        [f"- 位置 {i+1}：{c.get('name')}（{c.get('orientation', '正位')}）" for i, c in enumerate(cards)]
-    )
+    cards_desc = "\n".join([
+        f"- 位置 {i+1}：{c.get('name') or c.get('title') or c.get('zhName') or c.get('cardName') or c.get('card_name') or '未知牌卡'}（{'逆位' if c.get('reversed') or c.get('isReversed') else c.get('orientation', '正位')}）"
+        for i, c in enumerate(cards)
+    ])
 
     prompt = f"""你是一位專業、溫暖且具洞察力的塔羅占卜師。
 請根據使用者的問題、分類與抽出的三張塔羅牌（過去、現在、未來），給出量身訂做的深度解讀。
