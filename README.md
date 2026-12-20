@@ -41,18 +41,18 @@
 .
 ├── README.md
 ├── 前端/
-    ├── index.html          # 單頁式三階段畫面骨架與靜心／歷史面板
-    ├── style.css           # 深色星空毛玻璃風格、RWD 與 3D 翻牌樣式
-    ├── animation.js        # 靜心倒數、洗牌、切牌、78 張弧形展開與翻牌動效
-    ├── app.js              # 主流程控制、洗牌切牌演算法、抽牌渲染與事件串接
-    ├── history.js          # localStorage 歷史占卜紀錄存取與複製結果（成員 B）
-    ├── interpreter.js      # AI API 串接與備援解牌邏輯（成員 C）
-    ├── tarotData.json      # 78 張完整塔羅牌中英文名、圖片路徑與正逆位牌義
-    └── images/
-        ├── card-back.png           # 牌背圖檔（缺圖時自動降級為純 CSS 金線牌背）
-        ├── the-fool/card.png       # 大阿爾克那 22 張
-        ├── ace-of-wands/card.png   # 小阿爾克那 56 張（權杖／聖杯／寶劍／星幣）
-        └── ...（共 78 張）
+│   ├── index.html          # 單頁式三階段畫面骨架與靜心／歷史面板
+│   ├── style.css           # 深色星空毛玻璃風格、RWD 與 3D 翻牌樣式
+│   ├── animation.js        # 靜心倒數、洗牌、切牌、78 張弧形展開與翻牌動效
+│   ├── app.js              # 主流程控制、洗牌切牌演算法、抽牌渲染與事件串接
+│   ├── history.js          # localStorage 歷史占卜紀錄存取與複製結果（成員 B）
+│   ├── interpreter.js      # AI API 串接與備援解牌邏輯（成員 C）
+│   ├── tarotData.json      # 78 張完整塔羅牌中英文名、圖片路徑與正逆位牌義
+│   └── images/
+│       ├── card-back.png           # 牌背圖檔（缺圖時自動降級為純 CSS 金線牌背）
+│       ├── the-fool/card.png       # 大阿爾克那 22 張
+│       ├── ace-of-wands/card.png   # 小阿爾克那 56 張（權杖／聖杯／寶劍／星幣）
+│       └── ...（共 78 張）
 └── backend/backend/
    ├── server.py           # Flask 後端伺服器與 Gemini API 串接
    └── requirements.txt    # 後端 Python 套件清單
@@ -90,7 +90,7 @@ python3 -m http.server 8000
 | :--- | :--- | :--- | :--- |
 | **成員 A** | 前端視覺與互動動畫組 | `index.html`<br>`style.css`<br>`animation.js` | 整體 UI/UX 設計、RWD 排版、靜心儀式、疊牌／洗牌／切牌／78 張弧形展開與 3D 翻牌動畫 |
 | **成員 B** | 核心邏輯與狀態管理組 | `app.js`<br>`history.js` | 78 張 Fisher-Yates 洗牌與切牌資料運算、正逆位判定、流程控制、`localStorage` 歷史紀錄與複製分享 |
-| **成員 C** | 牌庫資料與 AI 解牌組 | `tarotData.json`<br>`interpreter.js`<br>`images/`<br>`backend/server.py`<br>`backend/requirements.txt`| 78 張牌庫資料與圖檔維護、Prompt 設計、AI API 深度解牌串接與離線備援機制 |
+| **成員 C** | 牌庫資料與 AI 解牌組 | `tarotData.json`<br>`interpreter.js`<br>`images/`<br>`server.py`<br>`requirements.txt`| 78 張牌庫資料與圖檔維護、Prompt 設計、AI API 深度解牌串接與離線備援機制 |
 
 ### 內部串接約定（給開發組員參考）
 - **動畫全域介面（`window.TarotAnimations`）**
