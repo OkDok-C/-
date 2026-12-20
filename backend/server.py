@@ -24,16 +24,14 @@ def tarot_reading():
     print("前端傳入的原始 cards 資料:", cards)
 
     def format_card(idx, c):
-        name = c.get("name") or c.get("title") or c.get("zhName") or c.get("cardName") or "未知牌卡"
-        ori = str(c.get("orientation", ""))
-        rev = c.get("reversed")
-        if rev is True or "逆" in ori or "rev" in ori.lower():
-            pos_text = "逆位"
-        else:
-            pos_text = "正位"
-        return f"- 位置 {idx+1}：{name}（{pos_text}）"
+        name_zh = c.get("nameZh") or c.get("name") or "未知牌卡"
+        name_en = c.get("nameEn", "")
+        full_name = f"{name_zh} ({name_en})" if name_en else name_zh
+        pos_text = "逆位" if c.get("isReversed") is True else "正位"
+        return f"- 位置 {idx+1}：{full_name}（{pos_text}）"
 
     cards_desc = "\n".join([format_card(i, c) for i, c in enumerate(cards)])
+
 
     prompt = f"""你是一位專業、溫暖且具洞察力的塔羅占卜師。
 請根據使用者的問題、分類與抽出的三張塔羅牌（過去、現在、未來），給出量身訂做的深度解讀。
