@@ -90,7 +90,7 @@
       "",
       `建議：${advice}`,
       "",
-      "— 來自 TAROWHY 星象塔羅指引",
+      "— 來自 TAROTWHY 星象塔羅指引",
     ].join("\n");
 
     try {
