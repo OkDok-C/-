@@ -29,6 +29,9 @@
 - **互動與動畫**：Vanilla JavaScript (ES6+)、Web Animations API
 - **資料與儲存**：JSON 78 張完整牌庫、`localStorage` 紀錄存取
 - **進階整合**：AI API 客製化牌義生成（含本地備援解牌）
+- **後端架構**：Python (Flask)、Flask-CORS、Gunicorn
+- **AI 服務**：Google Gemini API（模型：gemini-3.5-flash-lite）
+- **雲端部署**：GitHub Pages ＋ Render
 
 ---
 
@@ -37,7 +40,7 @@
 ```text
 .
 ├── README.md
-└── 前端/
+├── 前端/
     ├── index.html          # 單頁式三階段畫面骨架與靜心／歷史面板
     ├── style.css           # 深色星空毛玻璃風格、RWD 與 3D 翻牌樣式
     ├── animation.js        # 靜心倒數、洗牌、切牌、78 張弧形展開與翻牌動效
@@ -50,6 +53,10 @@
         ├── the-fool/card.png       # 大阿爾克那 22 張
         ├── ace-of-wands/card.png   # 小阿爾克那 56 張（權杖／聖杯／寶劍／星幣）
         └── ...（共 78 張）
+└── backend/backend/
+   ├── server.py           # Flask 後端伺服器與 Gemini API 串接
+   └── requirements.txt    # 後端 Python 套件清單
+   
 ```
 
 ---
@@ -71,8 +78,9 @@ python3 -m http.server 8000
 
 ---
 
-## 🚀 網頁啟動方式
+## 🚀 線上體驗（免架設）
 開啟網址 https://okdok-c.github.io/-/前端/
+補充提醒：因後端部署於 Render 免費方案，若超過 15 分鐘無人使用會進入休眠，首次抽牌解讀可能需等候約 30～50 秒喚醒伺服器。
 
 ---
 
@@ -82,7 +90,7 @@ python3 -m http.server 8000
 | :--- | :--- | :--- | :--- |
 | **成員 A** | 前端視覺與互動動畫組 | `index.html`<br>`style.css`<br>`animation.js` | 整體 UI/UX 設計、RWD 排版、靜心儀式、疊牌／洗牌／切牌／78 張弧形展開與 3D 翻牌動畫 |
 | **成員 B** | 核心邏輯與狀態管理組 | `app.js`<br>`history.js` | 78 張 Fisher-Yates 洗牌與切牌資料運算、正逆位判定、流程控制、`localStorage` 歷史紀錄與複製分享 |
-| **成員 C** | 牌庫資料與 AI 解牌組 | `tarotData.json`<br>`interpreter.js`<br>`images/` | 78 張牌庫資料與圖檔維護、Prompt 設計、AI API 深度解牌串接與離線備援機制 |
+| **成員 C** | 牌庫資料與 AI 解牌組 | `tarotData.json`<br>`interpreter.js`<br>`images/`<br>`backend/server.py`<br>`backend/requirements.txt`| 78 張牌庫資料與圖檔維護、Prompt 設計、AI API 深度解牌串接與離線備援機制 |
 
 ### 內部串接約定（給開發組員參考）
 - **動畫全域介面（`window.TarotAnimations`）**
@@ -101,5 +109,5 @@ python3 -m http.server 8000
 
 ## ⚠️ 注意事項
 
-- **API Key 安全**：若於本機串接 AI API，請勿將含真實金鑰的程式碼推送至公開 GitHub 儲存庫；公開部署時建議透過後端伺服器或 Serverless Function 轉發請求。
+- **API Key 安全**：本專案已透過 Render 後端環境變數安全轉發 AI 請求，前端程式碼與公開儲存庫均不包含真實金鑰。
 - **免責聲明**：本專案為網路課程學習作品，所有占卜結果僅供心靈探索與自我對話參考。
