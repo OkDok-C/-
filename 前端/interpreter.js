@@ -106,7 +106,36 @@
         throw new Error("API 回傳格式不完整");
       }
 
-      return { summary: data.summary, advice: data.advice };
+      // 依序組裝成前端認識的卡片格式（包含「▼ 延伸解讀」）
+      const details = Array.isArray(data.cardDetails) ? data.cardDetails : [];
+      const formattedCards = cards.map((card, index) => {
+        const info = card.isReversed ? card.reversed : card.upright;
+        const orientation = card.isReversed ? "逆位" : "正位";
+        const keywords = info.keywords.slice(0, 2).join("、");
+        const lines = [
+          `【${positions[index]}｜${card.nameZh}（${orientation}）】`,
+          `關鍵字：${keywords}`,
+          info.meaning,
+        ];
+        if (details[index]) {
+          lines.push(details[index]);
+        }
+        return lines.join("\n");
+      });
+
+      // 組裝最後兩張並排的行動卡片（避免奇數格空白）
+      if (Array.isArray(data.advice) && data.advice.length >= 2) {
+        formattedCards.push(`【下一步】\n${data.advice[0]}`);
+        formattedCards.push(`【回頭檢視】\n${data.advice[1]}`);
+      } else {
+        const adviceText = Array.isArray(data.advice)
+          ? data.advice.join("\n\n")
+          : String(data.advice);
+        formattedCards.push(adviceText);
+      }
+
+      return { summary: data.summary, advice: formattedCards.join("\n\n") };
+
     } catch (error) {
       console.warn("後端 AI 未連線，切換為本地備援解牌：", error);
       return getFallbackReading({ question, category, cards });
