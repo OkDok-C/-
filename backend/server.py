@@ -33,7 +33,6 @@ def tarot_reading():
 
     cards_desc = "\n".join([format_card(i, c) for i, c in enumerate(cards)])
 
-
     prompt = f"""你是一位專業、溫暖且具洞察力的塔羅占卜師。
 請根據使用者的問題、分類與抽出的三張塔羅牌（過去、現在、未來），給出量身訂做的深度解讀。
 占卜主題：{category}
@@ -45,21 +44,42 @@ def tarot_reading():
 - "summary": 整體局勢與針對問題的總結解讀（約 120-180 字）
 - "cardDetails": 一個包含 3 個字串的陣列（Array），依序對應「過去根源」、「現在狀態」、「未來方向」三張牌，針對使用者的問題與該張牌的正逆位，各寫一段約 40-60 字的「延伸解讀」與引導思考的提問
 - "advice": 結合三張牌給出的具體行動建議，請嚴格回傳一個包含 2 個字串的陣列：第一個字串是「下一步」的具體做法（約 50-80 字），第二個字串是「回頭檢視」的觀察重點（約 40-60 字）。不要加任何「建議你採取以下行動：」之類的開場白
-
 """
 
     try:
-        response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-            ),
-        )
+        models_to_try = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite"]
+        response = None
+        last_error = None
+
+        for model_name in models_to_try:
+            for attempt in range(2):
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                        ),
+                    )
+                    break
+                except Exception as e:
+                    last_error = e
+                    print(f"模型 {model_name} 第 {attempt + 1} 次呼叫失敗: {e}")
+                    if "503" in str(e):
+                        time.sleep(1.0)
+                        continue
+                    break
+            if response is not None:
+                break
+
+        if response is None:
+            raise last_error
+
         result = json.loads(response.text)
         return jsonify({
             "summary": result.get("summary", ""),
-            "advice": result.get("advice", ""),
+            "cardDetails": result.get("cardDetails", []),
+            "advice": result.get("advice", []),
         })
     except Exception as e:
         print("Gemini 解牌發生錯誤:", e)
